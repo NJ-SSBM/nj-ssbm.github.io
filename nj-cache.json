@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795910777878,
+  "lastUpdated": 1795918875601,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -202,14 +202,14 @@
       "tag": "theinstituter",
       "code": "BEL#294",
       "rank": "Platinum 3",
-      "elo": 1934.5521252156484,
-      "wins": 102,
-      "losses": 98,
+      "elo": 1933.8056008926767,
+      "wins": 103,
+      "losses": 100,
       "character": "CAPTAIN_FALCON",
       "secondary": "GANONDORF",
       "tertiary": "FALCO",
       "yesterdayElo": 1942.593125623545,
-      "eloDelta": -8.04100040789649,
+      "eloDelta": -8.7875247308682,
       "rankChange": "down",
       "location": null,
       "tournaments": []
