@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795939121821,
+  "lastUpdated": 1795940021811,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -119,6 +119,22 @@
       "tournaments": []
     },
     {
+      "tag": "HireEngInternEE",
+      "code": "DESO#590",
+      "rank": "Master 1",
+      "elo": 2240.1997201923386,
+      "wins": 108,
+      "losses": 93,
+      "character": "MARTH",
+      "secondary": "YOSHI",
+      "tertiary": "",
+      "yesterdayElo": 2257.5959896150716,
+      "eloDelta": -17.396269422732985,
+      "rankChange": "down",
+      "location": "ocean",
+      "tournaments": []
+    },
+    {
       "tag": "Anchor",
       "code": "ANCHOR#0",
       "rank": "Master 1",
@@ -132,22 +148,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "HireEngInternEE",
-      "code": "DESO#590",
-      "rank": "Master 1",
-      "elo": 2234.116644147438,
-      "wins": 107,
-      "losses": 93,
-      "character": "MARTH",
-      "secondary": "YOSHI",
-      "tertiary": "",
-      "yesterdayElo": 2257.5959896150716,
-      "eloDelta": -23.47934546763372,
-      "rankChange": "down",
-      "location": "ocean",
       "tournaments": []
     },
     {
