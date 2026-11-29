@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795930121591,
+  "lastUpdated": 1795932821651,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -122,15 +122,15 @@
       "tag": "HireEngInternEE",
       "code": "DESO#590",
       "rank": "Master 1",
-      "elo": 2257.5959896150716,
-      "wins": 101,
+      "elo": 2272.043125334243,
+      "wins": 102,
       "losses": 89,
       "character": "MARTH",
       "secondary": "YOSHI",
       "tertiary": "",
       "yesterdayElo": 2257.5959896150716,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 14.447135719171456,
+      "rankChange": "up",
       "location": "ocean",
       "tournaments": []
     },
@@ -487,7 +487,7 @@
       "tournaments": []
     },
     {
-      "tag": "chicken funy XD",
+      "tag": "supa didy jit",
       "code": "TUAH#67",
       "rank": "Silver 2",
       "elo": 1262.5798600349003,
