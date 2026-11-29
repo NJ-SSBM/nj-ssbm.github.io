@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795936421736,
+  "lastUpdated": 1795937321762,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -122,14 +122,14 @@
       "tag": "HireEngInternEE",
       "code": "DESO#590",
       "rank": "Master 2",
-      "elo": 2292.2393145736933,
-      "wins": 106,
+      "elo": 2294.009374957882,
+      "wins": 107,
       "losses": 90,
       "character": "MARTH",
       "secondary": "YOSHI",
       "tertiary": "",
       "yesterdayElo": 2257.5959896150716,
-      "eloDelta": 34.64332495862163,
+      "eloDelta": 36.413385342810216,
       "rankChange": "up",
       "location": "ocean",
       "tournaments": []
