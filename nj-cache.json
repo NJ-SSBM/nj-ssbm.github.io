@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796002122697,
+  "lastUpdated": 1796013822874,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -154,15 +154,15 @@
       "tag": "DARK ENOUGH",
       "code": "NJ#473",
       "rank": "Diamond 1",
-      "elo": 2053.9997061135655,
-      "wins": 36,
+      "elo": 2060.6039227904357,
+      "wins": 37,
       "losses": 37,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2053.9997061135655,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 6.604216676870237,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
