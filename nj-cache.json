@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796111092930,
+  "lastUpdated": 1796111992945,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -407,22 +407,6 @@
       "tournaments": []
     },
     {
-      "tag": "UrethraFranklin",
-      "code": "DICK#254",
-      "rank": "Silver 3",
-      "elo": 1373.7479709830268,
-      "wins": 21,
-      "losses": 18,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1496.199532107042,
-      "eloDelta": -122.45156112401514,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
@@ -435,6 +419,22 @@
       "yesterdayElo": 1357.2175185182887,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "UrethraFranklin",
+      "code": "DICK#254",
+      "rank": "Silver 3",
+      "elo": 1346.6937983527496,
+      "wins": 21,
+      "losses": 20,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1496.199532107042,
+      "eloDelta": -149.50573375429235,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
