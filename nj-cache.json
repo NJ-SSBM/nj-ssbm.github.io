@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796102092822,
+  "lastUpdated": 1796102992849,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -71,15 +71,15 @@
       "tag": "kdog",
       "code": "KDOG#261",
       "rank": "Grandmaster",
-      "elo": 2560.888298795827,
+      "elo": 2534.257864981045,
       "wins": 32,
-      "losses": 7,
+      "losses": 8,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2558.7325546075845,
-      "eloDelta": 2.155744188242352,
-      "rankChange": "up",
+      "eloDelta": -24.474689626539657,
+      "rankChange": "down",
       "location": null,
       "tournaments": [
         "rutgers",
@@ -119,7 +119,7 @@
       "tournaments": []
     },
     {
-      "tag": "LFaInternshipEE",
+      "tag": "LFanInternshpEE",
       "code": "DESO#590",
       "rank": "Master 2",
       "elo": 2333.1376645289483,
@@ -394,15 +394,15 @@
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Gold 1",
-      "elo": 1463.0911310692272,
+      "elo": 1449.2334377535117,
       "wins": 37,
-      "losses": 38,
+      "losses": 39,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1463.0911310692272,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -13.85769331571555,
+      "rankChange": "down",
       "location": "north",
       "tournaments": []
     },
