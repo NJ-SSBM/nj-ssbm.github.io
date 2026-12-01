@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796108392885,
+  "lastUpdated": 1796109292950,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -391,22 +391,6 @@
       "tournaments": []
     },
     {
-      "tag": "UrethraFranklin",
-      "code": "DICK#254",
-      "rank": "Gold 1",
-      "elo": 1445.6372398834035,
-      "wins": 21,
-      "losses": 15,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1496.199532107042,
-      "eloDelta": -50.56229222363845,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "KIRBY MASTER 67",
       "code": "RISN#993",
       "rank": "Gold 1",
@@ -419,6 +403,22 @@
       "yesterdayElo": 1441.1916210693375,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "UrethraFranklin",
+      "code": "DICK#254",
+      "rank": "Silver 3",
+      "elo": 1422.0560490192374,
+      "wins": 21,
+      "losses": 16,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1496.199532107042,
+      "eloDelta": -74.1434830878045,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
