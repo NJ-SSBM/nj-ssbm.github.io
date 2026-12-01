@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796111992945,
+  "lastUpdated": 1796112892940,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -375,22 +375,6 @@
       "tournaments": []
     },
     {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 1",
-      "elo": 1449.2334377535117,
-      "wins": 37,
-      "losses": 39,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1463.0911310692272,
-      "eloDelta": -13.85769331571555,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "KIRBY MASTER 67",
       "code": "RISN#993",
       "rank": "Gold 1",
@@ -404,6 +388,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Silver 3",
+      "elo": 1430.2951641658492,
+      "wins": 37,
+      "losses": 40,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1463.0911310692272,
+      "eloDelta": -32.79596690337803,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
@@ -426,14 +426,14 @@
       "tag": "UrethraFranklin",
       "code": "DICK#254",
       "rank": "Silver 3",
-      "elo": 1346.6937983527496,
+      "elo": 1317.5486634997073,
       "wins": 21,
-      "losses": 20,
+      "losses": 21,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1496.199532107042,
-      "eloDelta": -149.50573375429235,
+      "eloDelta": -178.6508686073346,
       "rankChange": "down",
       "location": null,
       "tournaments": []
