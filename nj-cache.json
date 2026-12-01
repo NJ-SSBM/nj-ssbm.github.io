@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796110192894,
+  "lastUpdated": 1796111092930,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -410,14 +410,14 @@
       "tag": "UrethraFranklin",
       "code": "DICK#254",
       "rank": "Silver 3",
-      "elo": 1405.845584353355,
+      "elo": 1373.7479709830268,
       "wins": 21,
-      "losses": 17,
+      "losses": 18,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1496.199532107042,
-      "eloDelta": -90.35394775368695,
+      "eloDelta": -122.45156112401514,
       "rankChange": "down",
       "location": null,
       "tournaments": []
