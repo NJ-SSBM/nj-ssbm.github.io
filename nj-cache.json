@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796099392773,
+  "lastUpdated": 1796100292787,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -122,15 +122,15 @@
       "tag": "LFaInternshipEE",
       "code": "DESO#590",
       "rank": "Master 2",
-      "elo": 2293.906557343804,
-      "wins": 120,
+      "elo": 2315.3275300238874,
+      "wins": 122,
       "losses": 96,
       "character": "MARTH",
       "secondary": "YOSHI",
       "tertiary": "",
       "yesterdayElo": 2306.9938120918,
-      "eloDelta": -13.087254747996212,
-      "rankChange": "down",
+      "eloDelta": 8.333717932087438,
+      "rankChange": "up",
       "location": "ocean",
       "tournaments": []
     },
