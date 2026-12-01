@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796156993594,
+  "lastUpdated": 1796169593637,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -295,6 +295,22 @@
       "tournaments": []
     },
     {
+      "tag": "pleebaporterjr",
+      "code": "STEVE#0",
+      "rank": "Gold 3",
+      "elo": 1654.6924136950174,
+      "wins": 30,
+      "losses": 38,
+      "character": "MARTH",
+      "secondary": "PIKACHU",
+      "tertiary": "CAPTAIN_FALCON",
+      "yesterdayElo": 1620.0142723702247,
+      "eloDelta": 34.678141324792705,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Ms. 4nthropy",
       "code": "ENVY#3",
       "rank": "Gold 2",
@@ -305,22 +321,6 @@
       "secondary": "SHEIK",
       "tertiary": "",
       "yesterdayElo": 1628.0839795692505,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "pleebaporterjr",
-      "code": "STEVE#0",
-      "rank": "Gold 2",
-      "elo": 1620.0142723702247,
-      "wins": 28,
-      "losses": 38,
-      "character": "MARTH",
-      "secondary": "PIKACHU",
-      "tertiary": "CAPTAIN_FALCON",
-      "yesterdayElo": 1620.0142723702247,
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
