@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796102992849,
+  "lastUpdated": 1796106592876,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -359,22 +359,6 @@
       "tournaments": []
     },
     {
-      "tag": "UrethraFranklin",
-      "code": "DICK#254",
-      "rank": "Gold 1",
-      "elo": 1496.199532107042,
-      "wins": 20,
-      "losses": 11,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1496.199532107042,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Dathomir",
       "code": "DATH#793",
       "rank": "Gold 1",
@@ -387,6 +371,22 @@
       "yesterdayElo": 1479.4403983529864,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "UrethraFranklin",
+      "code": "DICK#254",
+      "rank": "Gold 1",
+      "elo": 1460.57438764062,
+      "wins": 20,
+      "losses": 13,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1496.199532107042,
+      "eloDelta": -35.62514446642194,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
