@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796107492933,
+  "lastUpdated": 1796108392885,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -375,22 +375,6 @@
       "tournaments": []
     },
     {
-      "tag": "UrethraFranklin",
-      "code": "DICK#254",
-      "rank": "Gold 1",
-      "elo": 1461.9746492009301,
-      "wins": 21,
-      "losses": 14,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1496.199532107042,
-      "eloDelta": -34.224882906111816,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Gold 1",
@@ -404,6 +388,22 @@
       "eloDelta": -13.85769331571555,
       "rankChange": "down",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "UrethraFranklin",
+      "code": "DICK#254",
+      "rank": "Gold 1",
+      "elo": 1445.6372398834035,
+      "wins": 21,
+      "losses": 15,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1496.199532107042,
+      "eloDelta": -50.56229222363845,
+      "rankChange": "down",
+      "location": null,
       "tournaments": []
     },
     {
