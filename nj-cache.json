@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796086792547,
+  "lastUpdated": 1796087692582,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -119,7 +119,7 @@
       "tournaments": []
     },
     {
-      "tag": "LFaInternEngEE",
+      "tag": "LFaInternshipEE",
       "code": "DESO#590",
       "rank": "Master 2",
       "elo": 2306.9938120918,
@@ -218,14 +218,14 @@
       "tag": "ernie",
       "code": "BLUE#851",
       "rank": "Platinum 2",
-      "elo": 1899.1014915078413,
-      "wins": 110,
+      "elo": 1926.7606856273244,
+      "wins": 112,
       "losses": 112,
       "character": "FALCO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1898.136687504817,
-      "eloDelta": 0.9648040030242555,
+      "eloDelta": 28.623998122507373,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
