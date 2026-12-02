@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796175893787,
+  "lastUpdated": 1796176793796,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -68,6 +68,22 @@
       "tournaments": []
     },
     {
+      "tag": "Justin",
+      "code": "HAWK#2",
+      "rank": "Grandmaster",
+      "elo": 2548.5197277986126,
+      "wins": 24,
+      "losses": 6,
+      "character": "ICE_CLIMBERS",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2446.7285373166046,
+      "eloDelta": 101.791190482008,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "kdog",
       "code": "KDOG#261",
       "rank": "Grandmaster",
@@ -85,22 +101,6 @@
         "rutgers",
         "otw"
       ]
-    },
-    {
-      "tag": "Justin",
-      "code": "HAWK#2",
-      "rank": "Grandmaster",
-      "elo": 2512.4411188101662,
-      "wins": 23,
-      "losses": 6,
-      "character": "ICE_CLIMBERS",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2446.7285373166046,
-      "eloDelta": 65.71258149356163,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
     },
     {
       "tag": "Tempo",
