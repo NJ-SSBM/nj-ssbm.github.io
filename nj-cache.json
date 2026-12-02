@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796174093756,
+  "lastUpdated": 1796174993788,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -87,6 +87,22 @@
       ]
     },
     {
+      "tag": "Justin",
+      "code": "HAWK#2",
+      "rank": "Grandmaster",
+      "elo": 2505.8728476096003,
+      "wins": 22,
+      "losses": 6,
+      "character": "ICE_CLIMBERS",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2446.7285373166046,
+      "eloDelta": 59.14431029299567,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Tempo",
       "code": "TEMP#0",
       "rank": "Grandmaster",
@@ -100,22 +116,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
-      "tournaments": []
-    },
-    {
-      "tag": "Justin",
-      "code": "HAWK#2",
-      "rank": "Grandmaster",
-      "elo": 2439.2046555959487,
-      "wins": 20,
-      "losses": 6,
-      "character": "ICE_CLIMBERS",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2446.7285373166046,
-      "eloDelta": -7.523881720655936,
-      "rankChange": "down",
-      "location": null,
       "tournaments": []
     },
     {
