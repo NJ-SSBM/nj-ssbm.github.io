@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796169593637,
+  "lastUpdated": 1796174093756,
   "playerRanks": [
     {
       "tag": "Jude :3",
@@ -103,18 +103,18 @@
       "tournaments": []
     },
     {
-      "tag": "I Rigged Summit",
+      "tag": "Justin",
       "code": "HAWK#2",
       "rank": "Grandmaster",
-      "elo": 2446.7285373166046,
-      "wins": 19,
-      "losses": 5,
+      "elo": 2439.2046555959487,
+      "wins": 20,
+      "losses": 6,
       "character": "ICE_CLIMBERS",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2446.7285373166046,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -7.523881720655936,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
