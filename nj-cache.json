@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796329757188,
+  "lastUpdated": 1796331556862,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -71,15 +71,15 @@
       "tag": "I Rigged Summit",
       "code": "A#24",
       "rank": "Grandmaster",
-      "elo": 2572.3998102492833,
+      "elo": 2570.115133551736,
       "wins": 47,
-      "losses": 11,
+      "losses": 12,
       "character": "ICE_CLIMBERS",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2572.3998102492833,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -2.2846766975471837,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
