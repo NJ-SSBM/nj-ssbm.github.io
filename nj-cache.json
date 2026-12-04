@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796355857319,
+  "lastUpdated": 1796356757340,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -416,8 +416,8 @@
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
