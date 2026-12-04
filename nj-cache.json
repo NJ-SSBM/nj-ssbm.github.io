@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796354057333,
+  "lastUpdated": 1796355857319,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -404,6 +404,21 @@
       "eloDelta": 9.853089979436618,
       "rankChange": "up",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Silver 3",
+      "elo": 1406.9635240526218,
+      "wins": 4,
+      "losses": 1,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
       "tournaments": []
     },
     {
