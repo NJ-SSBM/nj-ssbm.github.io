@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796450358861,
+  "lastUpdated": 1796452158740,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -439,6 +439,22 @@
       "tournaments": []
     },
     {
+      "tag": "UrethraFranklin",
+      "code": "DICK#254",
+      "rank": "Silver 3",
+      "elo": 1320.4084087168417,
+      "wins": 23,
+      "losses": 24,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1299.1147726212732,
+      "eloDelta": 21.293636095568445,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Undeadmatrix",
       "code": "DEAD#342",
       "rank": "Silver 2",
@@ -451,22 +467,6 @@
       "yesterdayElo": 1315.6681633288463,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "UrethraFranklin",
-      "code": "DICK#254",
-      "rank": "Silver 2",
-      "elo": 1304.0523752385002,
-      "wins": 22,
-      "losses": 23,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1299.1147726212732,
-      "eloDelta": 4.937602617226958,
-      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
