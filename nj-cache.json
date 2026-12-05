@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796447658677,
+  "lastUpdated": 1796448558676,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -359,6 +359,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 1",
+      "elo": 1489.0053742935793,
+      "wins": 10,
+      "losses": 6,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1406.9635240526218,
+      "eloDelta": 82.0418502409575,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Dathomir",
       "code": "DATH#793",
       "rank": "Gold 1",
@@ -387,22 +403,6 @@
       "yesterdayElo": 1441.1916210693375,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Silver 3",
-      "elo": 1432.509981929878,
-      "wins": 8,
-      "losses": 6,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1406.9635240526218,
-      "eloDelta": 25.546457877256216,
-      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
