@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796445858666,
+  "lastUpdated": 1796446758744,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -375,22 +375,6 @@
       "tournaments": []
     },
     {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 1",
-      "elo": 1447.4321569019035,
-      "wins": 7,
-      "losses": 4,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1406.9635240526218,
-      "eloDelta": 40.468632849281676,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "KIRBY MASTER 67",
       "code": "RISN#993",
       "rank": "Gold 1",
@@ -420,6 +404,22 @@
       "eloDelta": -18.807282528639917,
       "rankChange": "down",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Silver 3",
+      "elo": 1412.0949521969585,
+      "wins": 7,
+      "losses": 6,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1406.9635240526218,
+      "eloDelta": 5.131428144336724,
+      "rankChange": "up",
+      "location": null,
       "tournaments": []
     },
     {
