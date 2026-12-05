@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796449458682,
+  "lastUpdated": 1796450358861,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -458,15 +458,15 @@
       "tag": "UrethraFranklin",
       "code": "DICK#254",
       "rank": "Silver 2",
-      "elo": 1299.1147726212732,
-      "wins": 21,
-      "losses": 22,
+      "elo": 1304.0523752385002,
+      "wins": 22,
+      "losses": 23,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1299.1147726212732,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 4.937602617226958,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
