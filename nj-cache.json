@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796446758744,
+  "lastUpdated": 1796447658677,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -68,6 +68,25 @@
       ]
     },
     {
+      "tag": "kdog",
+      "code": "KDOG#261",
+      "rank": "Grandmaster",
+      "elo": 2567.5243998285973,
+      "wins": 35,
+      "losses": 8,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2534.8881771095193,
+      "eloDelta": 32.63622271907798,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": [
+        "rutgers",
+        "otw"
+      ]
+    },
+    {
       "tag": "I Rigged Summit",
       "code": "A#24",
       "rank": "Grandmaster",
@@ -82,25 +101,6 @@
       "rankChange": "none",
       "location": null,
       "tournaments": []
-    },
-    {
-      "tag": "kdog",
-      "code": "KDOG#261",
-      "rank": "Grandmaster",
-      "elo": 2534.8881771095193,
-      "wins": 33,
-      "losses": 8,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2534.8881771095193,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": [
-        "rutgers",
-        "otw"
-      ]
     },
     {
       "tag": "Tempo",
@@ -391,6 +391,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Silver 3",
+      "elo": 1432.509981929878,
+      "wins": 8,
+      "losses": 6,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1406.9635240526218,
+      "eloDelta": 25.546457877256216,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Silver 3",
@@ -404,22 +420,6 @@
       "eloDelta": -18.807282528639917,
       "rankChange": "down",
       "location": "north",
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Silver 3",
-      "elo": 1412.0949521969585,
-      "wins": 7,
-      "losses": 6,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1406.9635240526218,
-      "eloDelta": 5.131428144336724,
-      "rankChange": "up",
-      "location": null,
       "tournaments": []
     },
     {
