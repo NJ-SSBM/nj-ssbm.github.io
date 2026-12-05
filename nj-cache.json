@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796444058675,
+  "lastUpdated": 1796444958677,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -391,22 +391,6 @@
       "tournaments": []
     },
     {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Silver 3",
-      "elo": 1430.607459581642,
-      "wins": 5,
-      "losses": 2,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1406.9635240526218,
-      "eloDelta": 23.643935529020155,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Silver 3",
@@ -420,6 +404,22 @@
       "eloDelta": -18.807282528639917,
       "rankChange": "down",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Silver 3",
+      "elo": 1358.4995742517362,
+      "wins": 5,
+      "losses": 4,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1406.9635240526218,
+      "eloDelta": -48.46394980088553,
+      "rankChange": "down",
+      "location": null,
       "tournaments": []
     },
     {
