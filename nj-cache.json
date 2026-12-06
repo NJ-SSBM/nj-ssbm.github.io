@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796538560231,
+  "lastUpdated": 1796543060339,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -522,15 +522,15 @@
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
-      "elo": 1261.3705344853104,
+      "elo": 1240.1917072234098,
       "wins": 28,
-      "losses": 29,
+      "losses": 30,
       "character": "FOX",
-      "secondary": "FALCO",
-      "tertiary": "MARTH",
+      "secondary": "MARTH",
+      "tertiary": "FALCO",
       "yesterdayElo": 1255.0433334016886,
-      "eloDelta": 6.3272010836217305,
-      "rankChange": "up",
+      "eloDelta": -14.85162617827882,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     }
