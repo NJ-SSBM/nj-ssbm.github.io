@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796594364069,
+  "lastUpdated": 1796595264112,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -261,6 +261,22 @@
       "tournaments": []
     },
     {
+      "tag": "JigglingMyPuffs",
+      "code": "SSL#398",
+      "rank": "Platinum 2",
+      "elo": 1876.725208539301,
+      "wins": 135,
+      "losses": 124,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1803.7007986331728,
+      "eloDelta": 73.02440990612831,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Arzada",
       "code": "ZADA#734",
       "rank": "Platinum 2",
@@ -274,22 +290,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "JigglingMyPuffs",
-      "code": "SSL#398",
-      "rank": "Platinum 1",
-      "elo": 1842.4881246168254,
-      "wins": 133,
-      "losses": 124,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1803.7007986331728,
-      "eloDelta": 38.787325983652636,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
