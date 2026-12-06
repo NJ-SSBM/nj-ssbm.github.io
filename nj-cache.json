@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796531360040,
+  "lastUpdated": 1796532260058,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -471,6 +471,22 @@
       "tournaments": []
     },
     {
+      "tag": "Truekaiju",
+      "code": "TRUE#211",
+      "rank": "Silver 2",
+      "elo": 1289.139133495897,
+      "wins": 23,
+      "losses": 24,
+      "character": "FOX",
+      "secondary": "MARTH",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1255.0433334016886,
+      "eloDelta": 34.09580009420847,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Skypiea",
       "code": "SKYE#503",
       "rank": "Silver 2",
@@ -500,22 +516,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "Truekaiju",
-      "code": "TRUE#211",
-      "rank": "Silver 2",
-      "elo": 1262.9656396733246,
-      "wins": 21,
-      "losses": 24,
-      "character": "FOX",
-      "secondary": "MARTH",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1255.0433334016886,
-      "eloDelta": 7.922306271635989,
-      "rankChange": "up",
-      "location": null,
       "tournaments": []
     },
     {
