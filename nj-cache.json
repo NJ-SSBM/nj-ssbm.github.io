@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796585363964,
+  "lastUpdated": 1796586263961,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -112,8 +112,8 @@
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
@@ -191,8 +191,8 @@
       "character": "PEACH",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
@@ -334,8 +334,8 @@
       "character": "FOX",
       "secondary": "SHEIK",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
