@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796529559996,
+  "lastUpdated": 1796530460017,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -503,6 +503,22 @@
       "tournaments": []
     },
     {
+      "tag": "Truekaiju",
+      "code": "TRUE#211",
+      "rank": "Silver 2",
+      "elo": 1262.691821837811,
+      "wins": 20,
+      "losses": 23,
+      "character": "FOX",
+      "secondary": "MARTH",
+      "tertiary": "",
+      "yesterdayElo": 1255.0433334016886,
+      "eloDelta": 7.648488436122307,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "bro tenor.com",
       "code": "TUAH#67",
       "rank": "Silver 2",
@@ -513,22 +529,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1262.5798600349003,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Truekaiju",
-      "code": "TRUE#211",
-      "rank": "Silver 2",
-      "elo": 1255.0433334016886,
-      "wins": 19,
-      "losses": 22,
-      "character": "FOX",
-      "secondary": "MARTH",
-      "tertiary": "",
-      "yesterdayElo": 1255.0433334016886,
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
