@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796590764033,
+  "lastUpdated": 1796591664048,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -280,14 +280,14 @@
       "tag": "JigglingMyPuffs",
       "code": "SSL#398",
       "rank": "Platinum 1",
-      "elo": 1826.6930480350447,
-      "wins": 130,
-      "losses": 122,
+      "elo": 1826.414507941211,
+      "wins": 131,
+      "losses": 123,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1803.7007986331728,
-      "eloDelta": 22.99224940187196,
+      "eloDelta": 22.713709308038233,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
