@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796595264112,
+  "lastUpdated": 1796596164096,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -264,14 +264,14 @@
       "tag": "JigglingMyPuffs",
       "code": "SSL#398",
       "rank": "Platinum 2",
-      "elo": 1876.725208539301,
+      "elo": 1871.3046534960706,
       "wins": 135,
-      "losses": 124,
+      "losses": 125,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1803.7007986331728,
-      "eloDelta": 73.02440990612831,
+      "eloDelta": 67.60385486289783,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
@@ -404,6 +404,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 1",
+      "elo": 1481.6115928323666,
+      "wins": 11,
+      "losses": 8,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1435.1351625451396,
+      "eloDelta": 46.476430287227004,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Dathomir",
       "code": "DATH#793",
       "rank": "Gold 1",
@@ -430,22 +446,6 @@
       "secondary": "JIGGLYPUFF",
       "tertiary": "FOX",
       "yesterdayElo": 1441.1916210693375,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Silver 3",
-      "elo": 1435.1351625451396,
-      "wins": 10,
-      "losses": 8,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1435.1351625451396,
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
