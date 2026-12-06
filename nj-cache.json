@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796579960885,
+  "lastUpdated": 1796585363964,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -103,6 +103,21 @@
       ]
     },
     {
+      "tag": "L7 | Freezus",
+      "code": "FREEZU#5",
+      "rank": "Grandmaster",
+      "elo": 2494.084291387189,
+      "wins": 142,
+      "losses": 45,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Tempo",
       "code": "TEMP#0",
       "rank": "Grandmaster",
@@ -163,6 +178,21 @@
       "yesterdayElo": 2060.6039227904357,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Shake Junt",
+      "code": "BOO#85",
+      "rank": "Diamond 1",
+      "elo": 2021.0964907369057,
+      "wins": 22,
+      "losses": 20,
+      "character": "PEACH",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -291,6 +321,21 @@
       "yesterdayElo": 1694.9254237377286,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "ttv/urmomsnips",
+      "code": "CHUD#129",
+      "rank": "Gold 3",
+      "elo": 1670.4348436549253,
+      "wins": 126,
+      "losses": 125,
+      "character": "FOX",
+      "secondary": "SHEIK",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
