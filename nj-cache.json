@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796579060813,
+  "lastUpdated": 1796579960885,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -199,22 +199,6 @@
       "tournaments": []
     },
     {
-      "tag": "theinstituter",
-      "code": "BEL#294",
-      "rank": "Platinum 3",
-      "elo": 1941.2589599565092,
-      "wins": 104,
-      "losses": 100,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "GANONDORF",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1933.8056008926767,
-      "eloDelta": 7.453359063832522,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "ernie",
       "code": "BLUE#851",
       "rank": "Platinum 2",
@@ -228,6 +212,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "theinstituter",
+      "code": "BEL#294",
+      "rank": "Platinum 2",
+      "elo": 1923.305265385443,
+      "wins": 104,
+      "losses": 101,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "GANONDORF",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1933.8056008926767,
+      "eloDelta": -10.500335507233785,
+      "rankChange": "down",
+      "location": null,
       "tournaments": []
     },
     {
