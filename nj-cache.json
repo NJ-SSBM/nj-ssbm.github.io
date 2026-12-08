@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796690604774,
+  "lastUpdated": 1796691504806,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -154,14 +154,14 @@
       "tag": "Anchor",
       "code": "ANCHOR#0",
       "rank": "Master 1",
-      "elo": 2215.8656117478176,
-      "wins": 38,
+      "elo": 2226.2879520854267,
+      "wins": 40,
       "losses": 31,
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2239.6380498165036,
-      "eloDelta": -23.772438068685915,
+      "eloDelta": -13.350097731076858,
       "rankChange": "down",
       "location": null,
       "tournaments": []
