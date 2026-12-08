@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796692404795,
+  "lastUpdated": 1796693304821,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -391,6 +391,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 1",
+      "elo": 1538.3035262768888,
+      "wins": 14,
+      "losses": 8,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1481.6115928323666,
+      "eloDelta": 56.69193344452219,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "TeamMagmaGrunt",
       "code": "MGMA#124",
       "rank": "Gold 1",
@@ -403,22 +419,6 @@
       "yesterdayElo": 1520.8604772700546,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 1",
-      "elo": 1520.6249418011853,
-      "wins": 13,
-      "losses": 8,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1481.6115928323666,
-      "eloDelta": 39.01334896881872,
-      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
