@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796693304821,
+  "lastUpdated": 1796696004897,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -378,15 +378,15 @@
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
-      "elo": 1616.3462598219958,
+      "elo": 1556.5932592473398,
       "wins": 14,
-      "losses": 9,
+      "losses": 11,
       "character": "SHEIK",
       "secondary": "FOX",
       "tertiary": "GANONDORF",
       "yesterdayElo": 1616.3462598219958,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -59.75300057465597,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
