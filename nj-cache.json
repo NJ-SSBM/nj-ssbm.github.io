@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796758105887,
+  "lastUpdated": 1796759005878,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -231,6 +231,22 @@
       "tournaments": []
     },
     {
+      "tag": "theinstituter",
+      "code": "BEL#294",
+      "rank": "Platinum 3",
+      "elo": 1945.7611268068197,
+      "wins": 107,
+      "losses": 102,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "GANONDORF",
+      "tertiary": "FALCO",
+      "yesterdayElo": 1923.305265385443,
+      "eloDelta": 22.455861421376767,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "ernie",
       "code": "BLUE#851",
       "rank": "Platinum 2",
@@ -244,22 +260,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
-      "tournaments": []
-    },
-    {
-      "tag": "theinstituter",
-      "code": "BEL#294",
-      "rank": "Platinum 2",
-      "elo": 1924.2547132161653,
-      "wins": 105,
-      "losses": 102,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "GANONDORF",
-      "tertiary": "FALCO",
-      "yesterdayElo": 1923.305265385443,
-      "eloDelta": 0.9494478307224199,
-      "rankChange": "up",
-      "location": null,
       "tournaments": []
     },
     {
