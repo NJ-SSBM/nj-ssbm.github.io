@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796696904976,
+  "lastUpdated": 1796699604976,
   "playerRanks": [
     {
       "tag": "stupid song",
@@ -458,15 +458,15 @@
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Silver 3",
-      "elo": 1421.340971616646,
+      "elo": 1405.5598216830883,
       "wins": 38,
-      "losses": 41,
+      "losses": 42,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1421.340971616646,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -15.781149933557572,
+      "rankChange": "down",
       "location": "north",
       "tournaments": []
     },
