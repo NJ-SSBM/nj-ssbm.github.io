@@ -1,6 +1,22 @@
 {
-  "lastUpdated": 1796742805678,
+  "lastUpdated": 1796752705860,
   "playerRanks": [
+    {
+      "tag": "Justin",
+      "code": "HAWK#2",
+      "rank": "Grandmaster",
+      "elo": 2652.1830623548512,
+      "wins": 38,
+      "losses": 8,
+      "character": "ICE_CLIMBERS",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2622.2727457766323,
+      "eloDelta": 29.910316578218954,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
     {
       "tag": "stupid song",
       "code": "BATS#195",
@@ -31,22 +47,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "south",
-      "tournaments": []
-    },
-    {
-      "tag": "Justin",
-      "code": "HAWK#2",
-      "rank": "Grandmaster",
-      "elo": 2622.2727457766323,
-      "wins": 35,
-      "losses": 8,
-      "character": "ICE_CLIMBERS",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2622.2727457766323,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
       "tournaments": []
     },
     {
