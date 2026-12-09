@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796787806444,
+  "lastUpdated": 1796789606427,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -18,22 +18,6 @@
       "tournaments": []
     },
     {
-      "tag": "stupid song",
-      "code": "BATS#195",
-      "rank": "Grandmaster",
-      "elo": 2650.8943844755986,
-      "wins": 308,
-      "losses": 74,
-      "character": "PEACH",
-      "secondary": "SHEIK",
-      "tertiary": "FOX",
-      "yesterdayElo": 2650.8943844755986,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "Jude :3",
       "code": "GREC#116",
       "rank": "Grandmaster",
@@ -47,6 +31,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "south",
+      "tournaments": []
+    },
+    {
+      "tag": "stupid song",
+      "code": "BATS#195",
+      "rank": "Grandmaster",
+      "elo": 2626.671219806421,
+      "wins": 308,
+      "losses": 75,
+      "character": "PEACH",
+      "secondary": "SHEIK",
+      "tertiary": "FOX",
+      "yesterdayElo": 2650.8943844755986,
+      "eloDelta": -24.22316466917755,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
