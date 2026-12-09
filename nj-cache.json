@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796783306359,
+  "lastUpdated": 1796784206394,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -154,15 +154,15 @@
       "tag": "Anchor",
       "code": "ANCHOR#0",
       "rank": "Master 1",
-      "elo": 2230.3279674996975,
-      "wins": 43,
-      "losses": 33,
+      "elo": 2225.178538892299,
+      "wins": 44,
+      "losses": 34,
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2226.2879520854267,
-      "eloDelta": 4.040015414270783,
-      "rankChange": "up",
+      "eloDelta": -1.1094131931276934,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
