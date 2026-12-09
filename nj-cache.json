@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796777906153,
+  "lastUpdated": 1796778806235,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -183,6 +183,22 @@
       "tournaments": []
     },
     {
+      "tag": "JigglingMyPuffs",
+      "code": "SSL#398",
+      "rank": "Diamond 1",
+      "elo": 2021.596721232263,
+      "wins": 148,
+      "losses": 130,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1908.6320266750004,
+      "eloDelta": 112.96469455726265,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Shake Junt",
       "code": "BOO#85",
       "rank": "Diamond 1",
@@ -196,22 +212,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "JigglingMyPuffs",
-      "code": "SSL#398",
-      "rank": "Platinum 3",
-      "elo": 1998.6365258178364,
-      "wins": 147,
-      "losses": 130,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1908.6320266750004,
-      "eloDelta": 90.00449914283604,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
@@ -551,7 +551,7 @@
       "tournaments": []
     },
     {
-      "tag": "delightfulclimb",
+      "tag": "bass down low",
       "code": "TUAH#67",
       "rank": "Silver 2",
       "elo": 1262.5798600349003,
