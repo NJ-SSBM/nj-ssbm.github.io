@@ -1,6 +1,24 @@
 {
-  "lastUpdated": 1796881407787,
+  "lastUpdated": 1796883207884,
   "playerRanks": [
+    {
+      "tag": "404Cray",
+      "code": "CRAY#527",
+      "rank": "Grandmaster",
+      "elo": 2665.2909706894725,
+      "wins": 168,
+      "losses": 40,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2610.329757244679,
+      "eloDelta": 54.96121344479343,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": [
+        "otw"
+      ]
+    },
     {
       "tag": "Justin",
       "code": "HAWK#2",
@@ -16,24 +34,6 @@
       "rankChange": "none",
       "location": null,
       "tournaments": []
-    },
-    {
-      "tag": "404Cray",
-      "code": "CRAY#527",
-      "rank": "Grandmaster",
-      "elo": 2651.738568606872,
-      "wins": 167,
-      "losses": 40,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2610.329757244679,
-      "eloDelta": 41.408811362192864,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": [
-        "otw"
-      ]
     },
     {
       "tag": "stupid song",
