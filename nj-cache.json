@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796808506649,
+  "lastUpdated": 1796863407505,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -503,6 +503,22 @@
       "tournaments": []
     },
     {
+      "tag": "PeanutbuttaRyan",
+      "code": "RYDA#315",
+      "rank": "Silver 2",
+      "elo": 1300.712116991815,
+      "wins": 16,
+      "losses": 19,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1279.0822100896394,
+      "eloDelta": 21.629906902175662,
+      "rankChange": "up",
+      "location": "ocean",
+      "tournaments": []
+    },
+    {
       "tag": "UrethraFranklin",
       "code": "DICK#254",
       "rank": "Silver 2",
@@ -532,22 +548,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "south",
-      "tournaments": []
-    },
-    {
-      "tag": "PeanutbuttaRyan",
-      "code": "RYDA#315",
-      "rank": "Silver 2",
-      "elo": 1279.0822100896394,
-      "wins": 15,
-      "losses": 19,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1279.0822100896394,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "ocean",
       "tournaments": []
     },
     {
