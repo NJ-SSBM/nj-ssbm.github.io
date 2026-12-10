@@ -1,18 +1,18 @@
 {
-  "lastUpdated": 1796883207884,
+  "lastUpdated": 1796885007849,
   "playerRanks": [
     {
       "tag": "404Cray",
       "code": "CRAY#527",
       "rank": "Grandmaster",
-      "elo": 2665.2909706894725,
-      "wins": 168,
+      "elo": 2686.138187182257,
+      "wins": 169,
       "losses": 40,
       "character": "FALCO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2610.329757244679,
-      "eloDelta": 54.96121344479343,
+      "eloDelta": 75.80842993757778,
       "rankChange": "up",
       "location": null,
       "tournaments": [
