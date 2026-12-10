@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796878707783,
+  "lastUpdated": 1796879607787,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -34,6 +34,24 @@
       "tournaments": []
     },
     {
+      "tag": "404Cray",
+      "code": "CRAY#527",
+      "rank": "Grandmaster",
+      "elo": 2643.259176704685,
+      "wins": 165,
+      "losses": 40,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2610.329757244679,
+      "eloDelta": 32.9294194600061,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": [
+        "otw"
+      ]
+    },
+    {
       "tag": "Jude :3",
       "code": "GREC#116",
       "rank": "Grandmaster",
@@ -48,24 +66,6 @@
       "rankChange": "none",
       "location": "south",
       "tournaments": []
-    },
-    {
-      "tag": "404Cray",
-      "code": "CRAY#527",
-      "rank": "Grandmaster",
-      "elo": 2634.0046062543097,
-      "wins": 164,
-      "losses": 40,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2610.329757244679,
-      "eloDelta": 23.674849009630634,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": [
-        "otw"
-      ]
     },
     {
       "tag": "I Rigged Summit",
