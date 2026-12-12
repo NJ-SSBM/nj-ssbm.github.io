@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797103607833,
+  "lastUpdated": 1797104507928,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -288,8 +288,8 @@
       "character": "FALCO",
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
