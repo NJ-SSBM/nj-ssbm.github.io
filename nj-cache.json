@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797108108054,
+  "lastUpdated": 1797110808964,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -132,6 +132,21 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "justice4persona",
+      "code": "VIET#145",
+      "rank": "Grandmaster",
+      "elo": 2397.56124915879,
+      "wins": 94,
+      "losses": 60,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "PEACH",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
       "tournaments": []
     },
     {
