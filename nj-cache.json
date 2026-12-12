@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797102707195,
+  "lastUpdated": 1797103607833,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -276,6 +276,21 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "CuteJosie",
+      "code": "CUTE#348",
+      "rank": "Platinum 2",
+      "elo": 1897.8713898078659,
+      "wins": 15,
+      "losses": 5,
+      "character": "FALCO",
+      "secondary": "CAPTAIN_FALCON",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
       "tournaments": []
     },
     {
