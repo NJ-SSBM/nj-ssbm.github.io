@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797202610412,
+  "lastUpdated": 1797203510526,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -327,22 +327,6 @@
       "tournaments": []
     },
     {
-      "tag": "The Milkman",
-      "code": "MILK#228",
-      "rank": "Gold 3",
-      "elo": 1701.9697533439785,
-      "wins": 20,
-      "losses": 14,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1701.9697533439785,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "Claw",
       "code": "CLAW#615",
       "rank": "Gold 3",
@@ -372,6 +356,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "The Milkman",
+      "code": "MILK#228",
+      "rank": "Gold 3",
+      "elo": 1668.989642775393,
+      "wins": 20,
+      "losses": 15,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1701.9697533439785,
+      "eloDelta": -32.98011056858559,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
@@ -618,9 +618,9 @@
       "tag": "Gaye Ping",
       "code": "BALL#393",
       "rank": "Silver 2",
-      "elo": 1219.7934921728042,
-      "wins": 5,
-      "losses": 6,
+      "elo": 1234.7181984635677,
+      "wins": 6,
+      "losses": 7,
       "character": "SAMUS",
       "secondary": "",
       "tertiary": "",
