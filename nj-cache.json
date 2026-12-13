@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797195410276,
+  "lastUpdated": 1797199910384,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -627,6 +627,21 @@
       "yesterdayElo": 1204.3692046167964,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 1",
+      "elo": 1106.9438953881547,
+      "wins": 2,
+      "losses": 4,
+      "character": "SAMUS",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     }
