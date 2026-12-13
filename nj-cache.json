@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797203510526,
+  "lastUpdated": 1797204410456,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -327,6 +327,22 @@
       "tournaments": []
     },
     {
+      "tag": "The Milkman",
+      "code": "MILK#228",
+      "rank": "Gold 3",
+      "elo": 1709.8910045720381,
+      "wins": 22,
+      "losses": 15,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1701.9697533439785,
+      "eloDelta": 7.921251228059646,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Claw",
       "code": "CLAW#615",
       "rank": "Gold 3",
@@ -356,22 +372,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "The Milkman",
-      "code": "MILK#228",
-      "rank": "Gold 3",
-      "elo": 1668.989642775393,
-      "wins": 20,
-      "losses": 15,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1701.9697533439785,
-      "eloDelta": -32.98011056858559,
-      "rankChange": "down",
-      "location": "north",
       "tournaments": []
     },
     {
@@ -615,21 +615,6 @@
       "tournaments": []
     },
     {
-      "tag": "Gaye Ping",
-      "code": "BALL#393",
-      "rank": "Silver 2",
-      "elo": 1234.7181984635677,
-      "wins": 6,
-      "losses": 7,
-      "character": "SAMUS",
-      "secondary": "",
-      "tertiary": "",
-      "eloDelta": 0,
-      "rankChange": "new",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
@@ -642,6 +627,21 @@
       "yesterdayElo": 1204.3692046167964,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 2",
+      "elo": 1202.7236610348855,
+      "wins": 6,
+      "losses": 8,
+      "character": "SAMUS",
+      "secondary": "",
+      "tertiary": "",
+      "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     }
