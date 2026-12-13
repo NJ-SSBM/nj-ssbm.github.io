@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797145009431,
+  "lastUpdated": 1797146809410,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -536,14 +536,14 @@
       "tag": "birthday boy",
       "code": "DICK#254",
       "rank": "Silver 2",
-      "elo": 1295.022535275285,
-      "wins": 26,
+      "elo": 1312.9265395449593,
+      "wins": 27,
       "losses": 29,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1291.718357509331,
-      "eloDelta": 3.3041777659539093,
+      "eloDelta": 21.20818203562817,
       "rankChange": "up",
       "location": null,
       "tournaments": []
