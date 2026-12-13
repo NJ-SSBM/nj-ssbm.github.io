@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797200810399,
+  "lastUpdated": 1797201710388,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -423,6 +423,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 1",
+      "elo": 1524.5483150582195,
+      "wins": 15,
+      "losses": 9,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1504.4091460160494,
+      "eloDelta": 20.139169042170124,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "TeamMagmaGrunt",
       "code": "MGMA#124",
       "rank": "Gold 1",
@@ -433,22 +449,6 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1520.8604772700546,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 1",
-      "elo": 1504.4091460160494,
-      "wins": 14,
-      "losses": 9,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1504.4091460160494,
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
@@ -615,6 +615,21 @@
       "tournaments": []
     },
     {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 2",
+      "elo": 1218.2236196852127,
+      "wins": 4,
+      "losses": 5,
+      "character": "SAMUS",
+      "secondary": "",
+      "tertiary": "",
+      "eloDelta": 0,
+      "rankChange": "new",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
@@ -627,21 +642,6 @@
       "yesterdayElo": 1204.3692046167964,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Gaye Ping",
-      "code": "BALL#393",
-      "rank": "Silver 1",
-      "elo": 1172.0140291942396,
-      "wins": 3,
-      "losses": 5,
-      "character": "SAMUS",
-      "secondary": "",
-      "tertiary": "",
-      "eloDelta": 0,
-      "rankChange": "new",
       "location": null,
       "tournaments": []
     }
