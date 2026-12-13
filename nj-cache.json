@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797140509394,
+  "lastUpdated": 1797142309410,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -533,22 +533,6 @@
       "tournaments": []
     },
     {
-      "tag": "birthday boy",
-      "code": "DICK#254",
-      "rank": "Silver 2",
-      "elo": 1311.2328124815708,
-      "wins": 25,
-      "losses": 27,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1291.718357509331,
-      "eloDelta": 19.51445497223972,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Source",
       "code": "SRC#0",
       "rank": "Silver 2",
@@ -560,6 +544,22 @@
       "tertiary": "",
       "eloDelta": 0,
       "rankChange": "new",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "birthday boy",
+      "code": "DICK#254",
+      "rank": "Silver 2",
+      "elo": 1289.5204987152322,
+      "wins": 25,
+      "losses": 28,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1291.718357509331,
+      "eloDelta": -2.19785879409892,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
