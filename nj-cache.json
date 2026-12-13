@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797204410456,
+  "lastUpdated": 1797205310472,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -330,14 +330,14 @@
       "tag": "The Milkman",
       "code": "MILK#228",
       "rank": "Gold 3",
-      "elo": 1709.8910045720381,
-      "wins": 22,
+      "elo": 1734.4017212987833,
+      "wins": 23,
       "losses": 15,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1701.9697533439785,
-      "eloDelta": 7.921251228059646,
+      "eloDelta": 32.431967954804804,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
