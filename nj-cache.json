@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797134209368,
+  "lastUpdated": 1797135109361,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -68,22 +68,6 @@
       "tournaments": []
     },
     {
-      "tag": "A24",
-      "code": "A#24",
-      "rank": "Grandmaster",
-      "elo": 2549.914954797562,
-      "wins": 49,
-      "losses": 13,
-      "character": "ICE_CLIMBERS",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2549.914954797562,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "kdog",
       "code": "KDOG#261",
       "rank": "Grandmaster",
@@ -101,6 +85,22 @@
         "rutgers",
         "otw"
       ]
+    },
+    {
+      "tag": "A24",
+      "code": "A#24",
+      "rank": "Grandmaster",
+      "elo": 2538.450189891547,
+      "wins": 49,
+      "losses": 14,
+      "character": "ICE_CLIMBERS",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2549.914954797562,
+      "eloDelta": -11.464764906015262,
+      "rankChange": "down",
+      "location": null,
+      "tournaments": []
     },
     {
       "tag": "L7 | Freezus",
