@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797273713377,
+  "lastUpdated": 1797274613381,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -538,14 +538,14 @@
       "tag": "Undeadmatrix",
       "code": "DEAD#342",
       "rank": "Silver 3",
-      "elo": 1379.5011195815532,
+      "elo": 1352.5504453672077,
       "wins": 8,
-      "losses": 9,
+      "losses": 11,
       "character": "FOX",
       "secondary": "FALCO",
       "tertiary": "",
       "yesterdayElo": 1315.6681633288463,
-      "eloDelta": 63.832956252706936,
+      "eloDelta": 36.88228203836138,
       "rankChange": "up",
       "location": null,
       "tournaments": []
