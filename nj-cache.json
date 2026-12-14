@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797208011515,
+  "lastUpdated": 1797208911540,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -384,8 +384,8 @@
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
