@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797240412955,
+  "lastUpdated": 1797273713377,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -535,6 +535,22 @@
       "tournaments": []
     },
     {
+      "tag": "Undeadmatrix",
+      "code": "DEAD#342",
+      "rank": "Silver 3",
+      "elo": 1379.5011195815532,
+      "wins": 8,
+      "losses": 9,
+      "character": "FOX",
+      "secondary": "FALCO",
+      "tertiary": "",
+      "yesterdayElo": 1315.6681633288463,
+      "eloDelta": 63.832956252706936,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Silver 3",
@@ -548,22 +564,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "Undeadmatrix",
-      "code": "DEAD#342",
-      "rank": "Silver 2",
-      "elo": 1315.6681633288463,
-      "wins": 7,
-      "losses": 9,
-      "character": "FOX",
-      "secondary": "FALCO",
-      "tertiary": "",
-      "yesterdayElo": 1315.6681633288463,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
       "tournaments": []
     },
     {
