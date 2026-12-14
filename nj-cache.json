@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797219711753,
+  "lastUpdated": 1797220611832,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -327,6 +327,21 @@
       "tournaments": []
     },
     {
+      "tag": "ttv/kaz_twitch",
+      "code": "KAZ#306",
+      "rank": "Gold 3",
+      "elo": 1736.7227786423894,
+      "wins": 8,
+      "losses": 3,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "eloDelta": 0,
+      "rankChange": "new",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "The Milkman",
       "code": "MILK#228",
       "rank": "Gold 3",
@@ -371,21 +386,6 @@
       "yesterdayElo": 1670.4348436549253,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "ttv/kaz_twitch",
-      "code": "KAZ#306",
-      "rank": "Gold 3",
-      "elo": 1670.414068704164,
-      "wins": 7,
-      "losses": 3,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "eloDelta": 0,
-      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
@@ -648,10 +648,10 @@
     {
       "tag": "Gaye Ping",
       "code": "BALL#393",
-      "rank": "Silver 1",
-      "elo": 1182.0846458640112,
-      "wins": 8,
-      "losses": 12,
+      "rank": "Silver 2",
+      "elo": 1192.5236942823765,
+      "wins": 9,
+      "losses": 13,
       "character": "SAMUS",
       "secondary": "",
       "tertiary": "",
