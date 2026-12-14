@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797222411685,
+  "lastUpdated": 1797223312696,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -438,6 +438,21 @@
       "tournaments": []
     },
     {
+      "tag": "マサヒロ サクライ",
+      "code": "DR#970",
+      "rank": "Gold 2",
+      "elo": 1559.854428031198,
+      "wins": 26,
+      "losses": 27,
+      "character": "FALCO",
+      "secondary": "FOX",
+      "tertiary": "SHEIK",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Midorima",
       "code": "BEEP#267",
       "rank": "Gold 1",
@@ -633,9 +648,9 @@
       "tag": "Gaye Ping",
       "code": "BALL#393",
       "rank": "Silver 2",
-      "elo": 1216.3904834919072,
-      "wins": 11,
-      "losses": 14,
+      "elo": 1230.4790774337675,
+      "wins": 13,
+      "losses": 15,
       "character": "SAMUS",
       "secondary": "",
       "tertiary": "",
