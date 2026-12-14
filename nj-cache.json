@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797205310472,
+  "lastUpdated": 1797208011515,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -371,6 +371,21 @@
       "yesterdayElo": 1670.4348436549253,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "ttv/kaz_twitch",
+      "code": "KAZ#306",
+      "rank": "Gold 3",
+      "elo": 1670.414068704164,
+      "wins": 7,
+      "losses": 3,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
