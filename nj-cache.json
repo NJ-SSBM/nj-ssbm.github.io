@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797223312696,
+  "lastUpdated": 1797224212782,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -447,8 +447,8 @@
       "character": "FALCO",
       "secondary": "FOX",
       "tertiary": "SHEIK",
-      "rankChange": "new",
       "eloDelta": 0,
+      "rankChange": "new",
       "location": null,
       "tournaments": []
     },
@@ -613,22 +613,6 @@
       "tournaments": []
     },
     {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 2",
-      "elo": 1271.0565298863262,
-      "wins": 60,
-      "losses": 62,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1271.0565298863262,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "bass down low",
       "code": "TUAH#67",
       "rank": "Silver 2",
@@ -648,14 +632,30 @@
       "tag": "Gaye Ping",
       "code": "BALL#393",
       "rank": "Silver 2",
-      "elo": 1230.4790774337675,
-      "wins": 13,
+      "elo": 1258.8272416064476,
+      "wins": 14,
       "losses": 15,
       "character": "SAMUS",
       "secondary": "",
       "tertiary": "",
       "eloDelta": 0,
       "rankChange": "new",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 2",
+      "elo": 1246.2612746926093,
+      "wins": 60,
+      "losses": 64,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1271.0565298863262,
+      "eloDelta": -24.795255193716912,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
