@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797220611832,
+  "lastUpdated": 1797221511692,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -329,9 +329,9 @@
     {
       "tag": "ttv/kaz_twitch",
       "code": "KAZ#306",
-      "rank": "Gold 3",
-      "elo": 1736.7227786423894,
-      "wins": 8,
+      "rank": "Platinum 1",
+      "elo": 1792.5064614627663,
+      "wins": 9,
       "losses": 3,
       "character": "FOX",
       "secondary": "",
@@ -630,6 +630,21 @@
       "tournaments": []
     },
     {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 2",
+      "elo": 1251.6509887883274,
+      "wins": 11,
+      "losses": 13,
+      "character": "SAMUS",
+      "secondary": "",
+      "tertiary": "",
+      "eloDelta": 0,
+      "rankChange": "new",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
@@ -642,21 +657,6 @@
       "yesterdayElo": 1204.3692046167964,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Gaye Ping",
-      "code": "BALL#393",
-      "rank": "Silver 2",
-      "elo": 1192.5236942823765,
-      "wins": 9,
-      "losses": 13,
-      "character": "SAMUS",
-      "secondary": "",
-      "tertiary": "",
-      "eloDelta": 0,
-      "rankChange": "new",
       "location": null,
       "tournaments": []
     }
