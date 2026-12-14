@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797234112776,
+  "lastUpdated": 1797235012803,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -647,14 +647,14 @@
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
-      "elo": 1228.2960129067628,
-      "wins": 33,
-      "losses": 37,
+      "elo": 1238.289686710583,
+      "wins": 34,
+      "losses": 38,
       "character": "FOX",
       "secondary": "MARTH",
       "tertiary": "FALCO",
       "yesterdayElo": 1204.3692046167964,
-      "eloDelta": 23.926808289966402,
+      "eloDelta": 33.92048209378663,
       "rankChange": "up",
       "location": null,
       "tournaments": []
