@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797300713901,
+  "lastUpdated": 1797301613909,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -247,7 +247,7 @@
       "tournaments": []
     },
     {
-      "tag": "drunkilovebeer",
+      "tag": "beer climbers",
       "code": "JAFA#300",
       "rank": "Platinum 3",
       "elo": 1960.3884201412695,
@@ -423,6 +423,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 2",
+      "elo": 1587.5522701816978,
+      "wins": 18,
+      "losses": 10,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1524.5483150582195,
+      "eloDelta": 63.00395512347836,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -451,22 +467,6 @@
       "yesterdayElo": 1559.854428031198,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 2",
-      "elo": 1551.7182839935667,
-      "wins": 17,
-      "losses": 10,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1524.5483150582195,
-      "eloDelta": 27.169968935347242,
-      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
