@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797299813880,
+  "lastUpdated": 1797300713901,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -457,15 +457,15 @@
     {
       "tag": "Midorima",
       "code": "BEEP#267",
-      "rank": "Gold 1",
-      "elo": 1537.6940512914048,
-      "wins": 16,
-      "losses": 9,
+      "rank": "Gold 2",
+      "elo": 1551.7182839935667,
+      "wins": 17,
+      "losses": 10,
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1524.5483150582195,
-      "eloDelta": 13.14573623318529,
+      "eloDelta": 27.169968935347242,
       "rankChange": "up",
       "location": null,
       "tournaments": []
