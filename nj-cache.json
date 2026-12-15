@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797371413389,
+  "lastUpdated": 1797377713481,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -423,6 +423,22 @@
       "tournaments": []
     },
     {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 2",
+      "elo": 1588.6767586500011,
+      "wins": 19,
+      "losses": 11,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1564.782355362237,
+      "eloDelta": 23.894403287764135,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -433,22 +449,6 @@
       "secondary": "FOX",
       "tertiary": "GANONDORF",
       "yesterdayElo": 1584.8995704749304,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 2",
-      "elo": 1564.782355362237,
-      "wins": 18,
-      "losses": 11,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1564.782355362237,
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
