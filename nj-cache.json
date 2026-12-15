@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797377713481,
+  "lastUpdated": 1797378613506,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -231,7 +231,7 @@
       "tournaments": []
     },
     {
-      "tag": "JigglingMyPuffs",
+      "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Platinum 3",
       "elo": 1965.4451508864977,
@@ -423,22 +423,6 @@
       "tournaments": []
     },
     {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 2",
-      "elo": 1588.6767586500011,
-      "wins": 19,
-      "losses": 11,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1564.782355362237,
-      "eloDelta": 23.894403287764135,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -451,6 +435,22 @@
       "yesterdayElo": 1584.8995704749304,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 2",
+      "elo": 1563.6903191768633,
+      "wins": 19,
+      "losses": 12,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1564.782355362237,
+      "eloDelta": -1.0920361853736722,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
