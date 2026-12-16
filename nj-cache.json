@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797449715603,
+  "lastUpdated": 1797450615636,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -279,22 +279,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Platinum 2",
-      "elo": 1910.4050577691983,
-      "wins": 151,
-      "losses": 143,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1918.967313080072,
-      "eloDelta": -8.562255310873752,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "[rainmaker]",
       "code": "MAT#878",
       "rank": "Platinum 2",
@@ -308,6 +292,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Platinum 2",
+      "elo": 1906.6501513561175,
+      "wins": 152,
+      "losses": 144,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1918.967313080072,
+      "eloDelta": -12.317161723954541,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
