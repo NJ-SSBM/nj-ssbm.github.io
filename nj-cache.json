@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797402014750,
+  "lastUpdated": 1797402914797,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -646,6 +646,22 @@
       "tournaments": []
     },
     {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 2",
+      "elo": 1263.9509653627517,
+      "wins": 79,
+      "losses": 82,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1267.3906784865503,
+      "eloDelta": -3.439713123798583,
+      "rankChange": "down",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "bass down low",
       "code": "TUAH#67",
       "rank": "Silver 2",
@@ -658,22 +674,6 @@
       "yesterdayElo": 1262.5798600349003,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 2",
-      "elo": 1239.1853464496467,
-      "wins": 76,
-      "losses": 82,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1267.3906784865503,
-      "eloDelta": -28.205332036903656,
-      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
