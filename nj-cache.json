@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797451515657,
+  "lastUpdated": 1797452415683,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -281,15 +281,15 @@
     {
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
-      "rank": "Platinum 2",
-      "elo": 1925.4118653844512,
-      "wins": 153,
+      "rank": "Platinum 3",
+      "elo": 1930.9793831271843,
+      "wins": 154,
       "losses": 144,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1918.967313080072,
-      "eloDelta": 6.444552304379158,
+      "eloDelta": 12.012070047112275,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
