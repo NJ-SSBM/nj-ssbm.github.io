@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797439815478,
+  "lastUpdated": 1797440715482,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -263,6 +263,22 @@
       "tournaments": []
     },
     {
+      "tag": "ernie",
+      "code": "BLUE#851",
+      "rank": "Platinum 3",
+      "elo": 1931.8187688997955,
+      "wins": 128,
+      "losses": 125,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1903.3429359893687,
+      "eloDelta": 28.47583291042679,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Platinum 2",
@@ -275,22 +291,6 @@
       "yesterdayElo": 1918.967313080072,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": "north",
-      "tournaments": []
-    },
-    {
-      "tag": "ernie",
-      "code": "BLUE#851",
-      "rank": "Platinum 2",
-      "elo": 1913.7049689835617,
-      "wins": 126,
-      "losses": 125,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1903.3429359893687,
-      "eloDelta": 10.362032994192987,
-      "rankChange": "up",
       "location": "north",
       "tournaments": []
     },
