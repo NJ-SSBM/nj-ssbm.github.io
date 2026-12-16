@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797399314761,
+  "lastUpdated": 1797400214748,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -263,22 +263,6 @@
       "tournaments": []
     },
     {
-      "tag": "ernie",
-      "code": "BLUE#851",
-      "rank": "Platinum 2",
-      "elo": 1920.8286787980287,
-      "wins": 124,
-      "losses": 124,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1925.4286606647343,
-      "eloDelta": -4.599981866705548,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Platinum 2",
@@ -307,6 +291,22 @@
       "eloDelta": 0,
       "rankChange": "new",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "ernie",
+      "code": "BLUE#851",
+      "rank": "Platinum 2",
+      "elo": 1903.3429359893687,
+      "wins": 124,
+      "losses": 125,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1925.4286606647343,
+      "eloDelta": -22.085724675365555,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
@@ -646,22 +646,6 @@
       "tournaments": []
     },
     {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 2",
-      "elo": 1267.3906784865503,
-      "wins": 74,
-      "losses": 79,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1267.3906784865503,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "bass down low",
       "code": "TUAH#67",
       "rank": "Silver 2",
@@ -674,6 +658,22 @@
       "yesterdayElo": 1262.5798600349003,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 2",
+      "elo": 1258.3502206203889,
+      "wins": 75,
+      "losses": 80,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1267.3906784865503,
+      "eloDelta": -9.040457866161432,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
