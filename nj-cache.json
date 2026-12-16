@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797382213617,
+  "lastUpdated": 1797392114704,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -276,6 +276,21 @@
       "eloDelta": -46.47783780642567,
       "rankChange": "down",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "[rainmaker]",
+      "code": "MAT#878",
+      "rank": "Platinum 2",
+      "elo": 1908.0819330527274,
+      "wins": 26,
+      "losses": 23,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "rankChange": "new",
+      "eloDelta": 0,
+      "location": null,
       "tournaments": []
     },
     {
