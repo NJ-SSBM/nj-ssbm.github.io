@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797380413558,
+  "lastUpdated": 1797381313577,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -247,22 +247,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Platinum 3",
-      "elo": 1960.1081844565826,
-      "wins": 151,
-      "losses": 139,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1965.4451508864977,
-      "eloDelta": -5.336966429915037,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "Virus",
       "code": "MELE#292",
       "rank": "Platinum 3",
@@ -276,6 +260,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Platinum 3",
+      "elo": 1937.1843419963902,
+      "wins": 151,
+      "losses": 141,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1965.4451508864977,
+      "eloDelta": -28.260808890107455,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
