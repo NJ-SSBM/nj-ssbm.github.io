@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797620045578,
+  "lastUpdated": 1797625445131,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -279,6 +279,22 @@
       "tournaments": []
     },
     {
+      "tag": "ernie",
+      "code": "BLUE#851",
+      "rank": "Platinum 2",
+      "elo": 1908.2058157663037,
+      "wins": 135,
+      "losses": 132,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1903.3429359893687,
+      "eloDelta": 4.86287977693496,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "[rainmaker]",
       "code": "MAT#878",
       "rank": "Platinum 2",
@@ -292,22 +308,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "ernie",
-      "code": "BLUE#851",
-      "rank": "Platinum 2",
-      "elo": 1907.3816219237683,
-      "wins": 133,
-      "losses": 130,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1903.3429359893687,
-      "eloDelta": 4.038685934399609,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
