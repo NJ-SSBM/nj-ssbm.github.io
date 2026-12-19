@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797653224010,
+  "lastUpdated": 1797654124049,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -631,22 +631,6 @@
       "tournaments": []
     },
     {
-      "tag": "Source",
-      "code": "SRC#0",
-      "rank": "Silver 2",
-      "elo": 1263.6670584411877,
-      "wins": 26,
-      "losses": 31,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1291.5254213338055,
-      "eloDelta": -27.858362892617833,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "bass down low",
       "code": "TUAH#67",
       "rank": "Silver 2",
@@ -659,6 +643,22 @@
       "yesterdayElo": 1262.5798600349003,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Source",
+      "code": "SRC#0",
+      "rank": "Silver 2",
+      "elo": 1259.8434832785376,
+      "wins": 27,
+      "losses": 32,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1291.5254213338055,
+      "eloDelta": -31.681938055267892,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
