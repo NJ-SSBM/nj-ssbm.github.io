@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797666724187,
+  "lastUpdated": 1797667624274,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -567,6 +567,22 @@
       "tournaments": []
     },
     {
+      "tag": "ya momma",
+      "code": "DICK#254",
+      "rank": "Silver 3",
+      "elo": 1338.943798257158,
+      "wins": 30,
+      "losses": 30,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1312.9265395449593,
+      "eloDelta": 26.01725871219878,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Silver 3",
@@ -580,22 +596,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "ya momma",
-      "code": "DICK#254",
-      "rank": "Silver 3",
-      "elo": 1330.7657432581973,
-      "wins": 29,
-      "losses": 30,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1312.9265395449593,
-      "eloDelta": 17.83920371323802,
-      "rankChange": "up",
-      "location": null,
       "tournaments": []
     },
     {
