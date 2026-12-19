@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797663124152,
+  "lastUpdated": 1797664024148,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -551,6 +551,38 @@
       "tournaments": []
     },
     {
+      "tag": "Undeadmatrix",
+      "code": "DEAD#342",
+      "rank": "Silver 3",
+      "elo": 1361.4684692978967,
+      "wins": 9,
+      "losses": 12,
+      "character": "FOX",
+      "secondary": "FALCO",
+      "tertiary": "",
+      "yesterdayElo": 1352.5504453672077,
+      "eloDelta": 8.91802393068906,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "ya momma",
+      "code": "DICK#254",
+      "rank": "Silver 3",
+      "elo": 1338.8523591171497,
+      "wins": 28,
+      "losses": 29,
+      "character": "SHEIK",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1312.9265395449593,
+      "eloDelta": 25.92581957219045,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Silver 3",
@@ -564,22 +596,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "Undeadmatrix",
-      "code": "DEAD#342",
-      "rank": "Silver 3",
-      "elo": 1328.0802251309988,
-      "wins": 8,
-      "losses": 12,
-      "character": "FOX",
-      "secondary": "FALCO",
-      "tertiary": "",
-      "yesterdayElo": 1352.5504453672077,
-      "eloDelta": -24.47022023620889,
-      "rankChange": "down",
-      "location": null,
       "tournaments": []
     },
     {
@@ -611,22 +627,6 @@
       "yesterdayElo": 1270.5968759636996,
       "eloDelta": 45.569773117564864,
       "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "ya momma",
-      "code": "DICK#254",
-      "rank": "Silver 2",
-      "elo": 1312.9265395449593,
-      "wins": 27,
-      "losses": 29,
-      "character": "SHEIK",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1312.9265395449593,
-      "eloDelta": 0,
-      "rankChange": "none",
       "location": null,
       "tournaments": []
     },
