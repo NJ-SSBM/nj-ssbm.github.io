@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797660424157,
+  "lastUpdated": 1797661324133,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -618,14 +618,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 2",
-      "elo": 1279.22492394011,
-      "wins": 82,
+      "elo": 1287.6584263081454,
+      "wins": 83,
       "losses": 86,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1267.5852375458462,
-      "eloDelta": 11.63968639426389,
+      "eloDelta": 20.073188762299196,
       "rankChange": "up",
       "location": null,
       "tournaments": []
