@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797672124218,
+  "lastUpdated": 1797728588622,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -522,15 +522,15 @@
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Gold 1",
-      "elo": 1489.0889637136618,
-      "wins": 47,
+      "elo": 1497.2745011141803,
+      "wins": 48,
       "losses": 44,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1489.0889637136618,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 8.18553740051857,
+      "rankChange": "up",
       "location": "north",
       "tournaments": []
     },
