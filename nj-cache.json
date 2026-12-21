@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797821290034,
+  "lastUpdated": 1797822189988,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -503,6 +503,22 @@
       "tournaments": []
     },
     {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 1",
+      "elo": 1529.7966877652086,
+      "wins": 52,
+      "losses": 46,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1497.2745011141803,
+      "eloDelta": 32.52218665102828,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "TeamMagmaGrunt",
       "code": "MGMA#124",
       "rank": "Gold 1",
@@ -516,22 +532,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 1",
-      "elo": 1508.7511865627753,
-      "wins": 50,
-      "losses": 46,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1497.2745011141803,
-      "eloDelta": 11.476685448594935,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
