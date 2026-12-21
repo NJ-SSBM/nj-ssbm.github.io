@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797822189988,
+  "lastUpdated": 1797823090080,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -487,6 +487,22 @@
       "tournaments": []
     },
     {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 2",
+      "elo": 1569.6427050507446,
+      "wins": 54,
+      "losses": 46,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1497.2745011141803,
+      "eloDelta": 72.36820393656421,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Midorima",
       "code": "BEEP#267",
       "rank": "Gold 2",
@@ -500,22 +516,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 1",
-      "elo": 1529.7966877652086,
-      "wins": 52,
-      "losses": 46,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1497.2745011141803,
-      "eloDelta": 32.52218665102828,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
