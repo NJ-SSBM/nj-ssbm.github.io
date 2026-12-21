@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797884291161,
+  "lastUpdated": 1797893291270,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -442,15 +442,15 @@
       "tag": "マサヒロ サクライ",
       "code": "DR#970",
       "rank": "Gold 2",
-      "elo": 1601.9707630590228,
+      "elo": 1595.3021802390576,
       "wins": 31,
-      "losses": 31,
+      "losses": 32,
       "character": "FALCO",
       "secondary": "SHEIK",
       "tertiary": "FOX",
       "yesterdayElo": 1601.9707630590228,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -6.668582819965195,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
