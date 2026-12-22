@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797966049807,
+  "lastUpdated": 1797966949824,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -295,6 +295,22 @@
       "tournaments": []
     },
     {
+      "tag": "ernie67",
+      "code": "BLUE#851",
+      "rank": "Platinum 2",
+      "elo": 1870.2332093029331,
+      "wins": 149,
+      "losses": 150,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1852.8867263239572,
+      "eloDelta": 17.346482978975928,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Arzada",
       "code": "ZADA#734",
       "rank": "Platinum 2",
@@ -308,22 +324,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "ernie67",
-      "code": "BLUE#851",
-      "rank": "Platinum 2",
-      "elo": 1853.863064170749,
-      "wins": 148,
-      "losses": 149,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1852.8867263239572,
-      "eloDelta": 0.976337846791921,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
