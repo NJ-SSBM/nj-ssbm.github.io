@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798017350689,
+  "lastUpdated": 1798067751472,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -103,6 +103,22 @@
       "tournaments": []
     },
     {
+      "tag": "L7 | Freezus",
+      "code": "FREEZU#5",
+      "rank": "Grandmaster",
+      "elo": 2492.2011813815807,
+      "wins": 149,
+      "losses": 49,
+      "character": "FOX",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2475.7197438785765,
+      "eloDelta": 16.481437503004145,
+      "rankChange": "up",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Tempo",
       "code": "TEMP#0",
       "rank": "Grandmaster",
@@ -116,22 +132,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
-      "tournaments": []
-    },
-    {
-      "tag": "L7 | Freezus",
-      "code": "FREEZU#5",
-      "rank": "Grandmaster",
-      "elo": 2475.7197438785765,
-      "wins": 147,
-      "losses": 49,
-      "character": "FOX",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2475.7197438785765,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
       "tournaments": []
     },
     {
