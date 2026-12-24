@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798080351626,
+  "lastUpdated": 1798081251642,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -185,16 +185,16 @@
     {
       "tag": "DARK ENOUGH",
       "code": "NJ#473",
-      "rank": "Diamond 1",
-      "elo": 2063.808636694418,
-      "wins": 42,
+      "rank": "Diamond 2",
+      "elo": 2084.807883697253,
+      "wins": 43,
       "losses": 41,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2064.5636301327427,
-      "eloDelta": -0.7549934383246182,
-      "rankChange": "down",
+      "eloDelta": 20.244253564510473,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
@@ -471,22 +471,6 @@
       "tournaments": []
     },
     {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 2",
-      "elo": 1577.0660603554147,
-      "wins": 59,
-      "losses": 50,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1592.4848261224965,
-      "eloDelta": -15.418765767081823,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "KIRBY MASTER 67",
       "code": "RISN#993",
       "rank": "Gold 2",
@@ -516,6 +500,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 2",
+      "elo": 1556.5534838286153,
+      "wins": 59,
+      "losses": 51,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1592.4848261224965,
+      "eloDelta": -35.931342293881244,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
