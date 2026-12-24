@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798076751579,
+  "lastUpdated": 1798079451652,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -185,16 +185,16 @@
     {
       "tag": "DARK ENOUGH",
       "code": "NJ#473",
-      "rank": "Diamond 1",
-      "elo": 2064.5636301327427,
-      "wins": 41,
+      "rank": "Diamond 2",
+      "elo": 2073.6712619238397,
+      "wins": 42,
       "losses": 40,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2064.5636301327427,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 9.107631791096992,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
