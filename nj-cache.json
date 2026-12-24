@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798148752694,
+  "lastUpdated": 1798149652719,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -106,14 +106,14 @@
       "tag": "L7 | Freezus",
       "code": "FREEZU#5",
       "rank": "Grandmaster",
-      "elo": 2506.170080502898,
-      "wins": 161,
+      "elo": 2510.2669898951053,
+      "wins": 163,
       "losses": 52,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2492.710997783197,
-      "eloDelta": 13.4590827197012,
+      "eloDelta": 17.55599211190838,
       "rankChange": "up",
       "location": null,
       "tournaments": []
