@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798154152774,
+  "lastUpdated": 1798155052788,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -154,14 +154,14 @@
       "tag": "LFanInternshpEE",
       "code": "DESO#590",
       "rank": "Master 2",
-      "elo": 2281.5628588349014,
+      "elo": 2280.7120918728983,
       "wins": 127,
-      "losses": 100,
+      "losses": 101,
       "character": "MARTH",
       "secondary": "YOSHI",
       "tertiary": "",
       "yesterdayElo": 2333.1376645289483,
-      "eloDelta": -51.57480569404697,
+      "eloDelta": -52.42557265605001,
       "rankChange": "down",
       "location": "ocean",
       "tournaments": []
