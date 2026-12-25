@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798186553245,
+  "lastUpdated": 1798188353362,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -231,22 +231,6 @@
       "tournaments": []
     },
     {
-      "tag": "theinstituter",
-      "code": "BEL#294",
-      "rank": "Platinum 3",
-      "elo": 1967.1510485722608,
-      "wins": 132,
-      "losses": 123,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "FALCO",
-      "tertiary": "GANONDORF",
-      "yesterdayElo": 1967.1510485722608,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "beer climbers",
       "code": "JAFA#300",
       "rank": "Platinum 3",
@@ -275,6 +259,22 @@
       "yesterdayElo": 1959.9514924413822,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "theinstituter",
+      "code": "BEL#294",
+      "rank": "Platinum 3",
+      "elo": 1958.0650896828329,
+      "wins": 132,
+      "losses": 124,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "FALCO",
+      "tertiary": "GANONDORF",
+      "yesterdayElo": 1967.1510485722608,
+      "eloDelta": -9.085958889427957,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
