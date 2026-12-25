@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798229753936,
+  "lastUpdated": 1798230653948,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -215,22 +215,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Platinum 3",
-      "elo": 1966.4653261500243,
-      "wins": 183,
-      "losses": 168,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1991.9105279608207,
-      "eloDelta": -25.445201810796334,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "beer climbers",
       "code": "JAFA#300",
       "rank": "Platinum 3",
@@ -276,6 +260,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Platinum 3",
+      "elo": 1947.479390195314,
+      "wins": 183,
+      "losses": 169,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1991.9105279608207,
+      "eloDelta": -44.43113776550672,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
