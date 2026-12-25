@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798188353362,
+  "lastUpdated": 1798189253288,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -12,8 +12,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2684.3860132598275,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": [
         "otw"
@@ -30,8 +30,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2679.9561168293176,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -46,8 +46,8 @@
       "secondary": "SHEIK",
       "tertiary": "FOX",
       "yesterdayElo": 2651.0518662269114,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -62,8 +62,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2637.4042897885147,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "south",
       "tournaments": []
     },
@@ -78,8 +78,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2538.6198150563823,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": [
         "rutgers",
@@ -97,8 +97,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2538.450189891547,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -112,9 +112,9 @@
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 2492.710997783197,
-      "eloDelta": 18.976237994650546,
-      "rankChange": "up",
+      "yesterdayElo": 2511.6872357778475,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -129,8 +129,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2475.825763100969,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -145,8 +145,8 @@
       "secondary": "PEACH",
       "tertiary": "",
       "yesterdayElo": 2369.275378632988,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -160,9 +160,9 @@
       "character": "MARTH",
       "secondary": "YOSHI",
       "tertiary": "",
-      "yesterdayElo": 2333.1376645289483,
-      "eloDelta": -52.42557265605001,
-      "rankChange": "down",
+      "yesterdayElo": 2280.7120918728983,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": "ocean",
       "tournaments": []
     },
@@ -177,8 +177,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2205.2448994280076,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -193,8 +193,8 @@
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 2084.807883697253,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -209,8 +209,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2021.0964907369057,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -224,9 +224,9 @@
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1984.1064553883464,
-      "eloDelta": 7.804072572474297,
-      "rankChange": "up",
+      "yesterdayElo": 1991.9105279608207,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -241,8 +241,8 @@
       "secondary": "FOX",
       "tertiary": "",
       "yesterdayElo": 1960.3884201412695,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -257,8 +257,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1959.9514924413822,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -272,9 +272,9 @@
       "character": "CAPTAIN_FALCON",
       "secondary": "FALCO",
       "tertiary": "GANONDORF",
-      "yesterdayElo": 1967.1510485722608,
-      "eloDelta": -9.085958889427957,
-      "rankChange": "down",
+      "yesterdayElo": 1958.0650896828329,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -289,8 +289,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1908.0819330527274,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -305,8 +305,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1868.945833104046,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -321,8 +321,8 @@
       "secondary": "FOX",
       "tertiary": "SHEIK",
       "yesterdayElo": 1860.972321062381,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "ocean",
       "tournaments": []
     },
@@ -337,8 +337,8 @@
       "secondary": "CAPTAIN_FALCON",
       "tertiary": "MARTH",
       "yesterdayElo": 1826.8429430643566,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -353,8 +353,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1792.5064614627663,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -369,8 +369,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1709.5463024914388,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -385,8 +385,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1694.9254237377286,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -401,8 +401,8 @@
       "secondary": "SHEIK",
       "tertiary": "",
       "yesterdayElo": 1670.4348436549253,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -417,8 +417,8 @@
       "secondary": "PIKACHU",
       "tertiary": "CAPTAIN_FALCON",
       "yesterdayElo": 1654.6924136950174,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -433,8 +433,8 @@
       "secondary": "SHEIK",
       "tertiary": "",
       "yesterdayElo": 1628.0839795692505,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -449,8 +449,8 @@
       "secondary": "SHEIK",
       "tertiary": "FOX",
       "yesterdayElo": 1627.255492197199,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -465,8 +465,8 @@
       "secondary": "FOX",
       "tertiary": "GANONDORF",
       "yesterdayElo": 1584.8995704749304,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -481,8 +481,8 @@
       "secondary": "JIGGLYPUFF",
       "tertiary": "FOX",
       "yesterdayElo": 1570.6392544857827,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -497,8 +497,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1563.6903191768633,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -513,8 +513,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1556.5534838286153,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "north",
       "tournaments": []
     },
@@ -529,8 +529,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1520.8604772700546,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -560,9 +560,9 @@
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1335.3018724151655,
-      "eloDelta": 56.474036283824034,
-      "rankChange": "up",
+      "yesterdayElo": 1391.7759086989895,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -576,9 +576,9 @@
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
-      "yesterdayElo": 1358.1745385553295,
-      "eloDelta": -1.2812973797756513,
-      "rankChange": "down",
+      "yesterdayElo": 1356.8932411755538,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -593,8 +593,8 @@
       "secondary": "FALCO",
       "tertiary": "",
       "yesterdayElo": 1349.8509702731258,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -609,8 +609,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "ocean",
       "tournaments": []
     },
@@ -624,9 +624,9 @@
       "character": "SAMUS",
       "secondary": "SHEIK",
       "tertiary": "",
-      "yesterdayElo": 1316.1666490812645,
-      "eloDelta": -21.649977824672987,
-      "rankChange": "down",
+      "yesterdayElo": 1294.5166712565915,
+      "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -641,8 +641,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1262.5798600349003,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -657,8 +657,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1250.7624152874946,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -673,8 +673,8 @@
       "secondary": "MARTH",
       "tertiary": "FALCO",
       "yesterdayElo": 1229.2663204086944,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": null,
       "tournaments": []
     },
@@ -689,8 +689,8 @@
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1048.9194406747692,
-      "eloDelta": 0,
       "rankChange": "none",
+      "eloDelta": 0,
       "location": "south",
       "tournaments": []
     }
