@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798164052899,
+  "lastUpdated": 1798164952907,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -551,22 +551,6 @@
       "tournaments": []
     },
     {
-      "tag": "Gaye Ping",
-      "code": "BALL#393",
-      "rank": "Silver 3",
-      "elo": 1372.829456879831,
-      "wins": 23,
-      "losses": 20,
-      "character": "SAMUS",
-      "secondary": "SHEIK",
-      "tertiary": "",
-      "yesterdayElo": 1316.1666490812645,
-      "eloDelta": 56.66280779856652,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
@@ -595,6 +579,22 @@
       "yesterdayElo": 1349.8509702731258,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 3",
+      "elo": 1345.652527633079,
+      "wins": 23,
+      "losses": 21,
+      "character": "SAMUS",
+      "secondary": "SHEIK",
+      "tertiary": "",
+      "yesterdayElo": 1316.1666490812645,
+      "eloDelta": 29.485878551814494,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
