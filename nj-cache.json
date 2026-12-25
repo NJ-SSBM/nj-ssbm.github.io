@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798176653003,
+  "lastUpdated": 1798177553046,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -554,15 +554,15 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1357.2970592880722,
-      "wins": 94,
-      "losses": 92,
+      "elo": 1364.0459883475141,
+      "wins": 95,
+      "losses": 93,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1358.1745385553295,
-      "eloDelta": -0.8774792672572858,
-      "rankChange": "down",
+      "eloDelta": 5.871449792184649,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
@@ -579,22 +579,6 @@
       "yesterdayElo": 1349.8509702731258,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "Gaye Ping",
-      "code": "BALL#393",
-      "rank": "Silver 3",
-      "elo": 1345.652527633079,
-      "wins": 23,
-      "losses": 21,
-      "character": "SAMUS",
-      "secondary": "SHEIK",
-      "tertiary": "",
-      "yesterdayElo": 1316.1666490812645,
-      "eloDelta": 29.485878551814494,
-      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
@@ -628,6 +612,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
+      "tournaments": []
+    },
+    {
+      "tag": "Gaye Ping",
+      "code": "BALL#393",
+      "rank": "Silver 2",
+      "elo": 1307.5248536098534,
+      "wins": 23,
+      "losses": 23,
+      "character": "SAMUS",
+      "secondary": "SHEIK",
+      "tertiary": "",
+      "yesterdayElo": 1316.1666490812645,
+      "eloDelta": -8.641795471411115,
+      "rankChange": "down",
+      "location": null,
       "tournaments": []
     },
     {
