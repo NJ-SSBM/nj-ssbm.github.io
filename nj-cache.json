@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798182953154,
+  "lastUpdated": 1798183853166,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -586,15 +586,15 @@
       "tag": "ya momma",
       "code": "DICK#254",
       "rank": "Silver 3",
-      "elo": 1332.5764027553937,
-      "wins": 30,
+      "elo": 1345.366593084867,
+      "wins": 31,
       "losses": 32,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1335.3018724151655,
-      "eloDelta": -2.725469659771761,
-      "rankChange": "down",
+      "eloDelta": 10.0647206697015,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
