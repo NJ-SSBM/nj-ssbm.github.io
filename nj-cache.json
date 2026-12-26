@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798230653948,
+  "lastUpdated": 1798253154241,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -314,15 +314,15 @@
       "tag": "Arzada",
       "code": "ZADA#734",
       "rank": "Platinum 2",
-      "elo": 1860.972321062381,
+      "elo": 1844.1070257387719,
       "wins": 11,
-      "losses": 11,
+      "losses": 12,
       "character": "MARTH",
       "secondary": "FOX",
       "tertiary": "SHEIK",
       "yesterdayElo": 1860.972321062381,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -16.86529532360919,
+      "rankChange": "down",
       "location": "ocean",
       "tournaments": []
     },
