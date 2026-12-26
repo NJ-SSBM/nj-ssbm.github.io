@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798313455161,
+  "lastUpdated": 1798314355172,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -311,22 +311,6 @@
       "tournaments": []
     },
     {
-      "tag": "ernie67",
-      "code": "BLUE#851",
-      "rank": "Platinum 1",
-      "elo": 1837.424801956463,
-      "wins": 154,
-      "losses": 158,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1868.945833104046,
-      "eloDelta": -31.521031147583017,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "CuteJosie",
       "code": "CUTE#348",
       "rank": "Platinum 1",
@@ -340,6 +324,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "ernie67",
+      "code": "BLUE#851",
+      "rank": "Platinum 1",
+      "elo": 1824.2619451920611,
+      "wins": 155,
+      "losses": 160,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1868.945833104046,
+      "eloDelta": -44.68388791198481,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
