@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798330555451,
+  "lastUpdated": 1798331455455,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -247,22 +247,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Platinum 3",
-      "elo": 1958.7630885669337,
-      "wins": 184,
-      "losses": 169,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1947.479390195314,
-      "eloDelta": 11.283698371619721,
-      "rankChange": "up",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "theinstituter",
       "code": "BEL#294",
       "rank": "Platinum 3",
@@ -276,6 +260,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Platinum 3",
+      "elo": 1935.757497635164,
+      "wins": 184,
+      "losses": 170,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1947.479390195314,
+      "eloDelta": -11.721892560149854,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
@@ -455,6 +455,22 @@
       "tournaments": []
     },
     {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 2",
+      "elo": 1585.7977192907686,
+      "wins": 61,
+      "losses": 51,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1556.5534838286153,
+      "eloDelta": 29.244235462153256,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -484,22 +500,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 2",
-      "elo": 1570.209076476744,
-      "wins": 60,
-      "losses": 51,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1556.5534838286153,
-      "eloDelta": 13.655592648128732,
-      "rankChange": "up",
-      "location": "north",
       "tournaments": []
     },
     {
