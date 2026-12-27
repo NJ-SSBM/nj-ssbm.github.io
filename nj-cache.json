@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798331455455,
+  "lastUpdated": 1798332355493,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -266,15 +266,15 @@
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Platinum 3",
-      "elo": 1935.757497635164,
-      "wins": 184,
+      "elo": 1948.5119983228176,
+      "wins": 185,
       "losses": 170,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1947.479390195314,
-      "eloDelta": -11.721892560149854,
-      "rankChange": "down",
+      "eloDelta": 1.0326081275036358,
+      "rankChange": "up",
       "location": "north",
       "tournaments": []
     },
@@ -455,22 +455,6 @@
       "tournaments": []
     },
     {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 2",
-      "elo": 1585.7977192907686,
-      "wins": 61,
-      "losses": 51,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1556.5534838286153,
-      "eloDelta": 29.244235462153256,
-      "rankChange": "up",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -500,6 +484,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 2",
+      "elo": 1570.2097075449212,
+      "wins": 61,
+      "losses": 53,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1556.5534838286153,
+      "eloDelta": 13.65622371630593,
+      "rankChange": "up",
+      "location": "north",
       "tournaments": []
     },
     {
