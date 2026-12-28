@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798428034541,
+  "lastUpdated": 1798428934494,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -650,15 +650,15 @@
       "tag": "Source",
       "code": "SRC#0",
       "rank": "Silver 2",
-      "elo": 1250.6623717416528,
-      "wins": 30,
-      "losses": 36,
+      "elo": 1251.3093593913782,
+      "wins": 31,
+      "losses": 37,
       "character": "FALCO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1250.7624152874946,
-      "eloDelta": -0.10004354584179964,
-      "rankChange": "none",
+      "eloDelta": 0.5469441038835612,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
