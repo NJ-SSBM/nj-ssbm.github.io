@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798489444215,
+  "lastUpdated": 1798490344152,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -151,7 +151,7 @@
       "tournaments": []
     },
     {
-      "tag": "KazIsSoHot",
+      "tag": "kadildo",
       "code": "DESO#590",
       "rank": "Master 2",
       "elo": 2280.7120918728983,
@@ -217,15 +217,15 @@
     {
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
-      "rank": "Diamond 1",
-      "elo": 2005.465787878934,
+      "rank": "Platinum 3",
+      "elo": 1998.895552820558,
       "wins": 191,
-      "losses": 172,
+      "losses": 173,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1953.446999506309,
-      "eloDelta": 52.01878837262484,
+      "eloDelta": 45.448553314248784,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
