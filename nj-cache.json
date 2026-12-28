@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798426234445,
+  "lastUpdated": 1798427134473,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -647,22 +647,6 @@
       "tournaments": []
     },
     {
-      "tag": "Source",
-      "code": "SRC#0",
-      "rank": "Silver 2",
-      "elo": 1250.7624152874946,
-      "wins": 29,
-      "losses": 35,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1250.7624152874946,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Truekaiju",
       "code": "TRUE#211",
       "rank": "Silver 2",
@@ -675,6 +659,22 @@
       "yesterdayElo": 1229.2663204086944,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Source",
+      "code": "SRC#0",
+      "rank": "Silver 2",
+      "elo": 1227.439451197468,
+      "wins": 29,
+      "losses": 36,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1250.7624152874946,
+      "eloDelta": -23.322964090026517,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
