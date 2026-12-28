@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798362955993,
+  "lastUpdated": 1798424434816,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -151,7 +151,7 @@
       "tournaments": []
     },
     {
-      "tag": "LFanInternshpEE",
+      "tag": "KazIsSoHot",
       "code": "DESO#590",
       "rank": "Master 2",
       "elo": 2280.7120918728983,
@@ -281,16 +281,16 @@
     {
       "tag": "[rainmaker]",
       "code": "MAT#878",
-      "rank": "Platinum 2",
-      "elo": 1908.0819330527274,
-      "wins": 26,
+      "rank": "Platinum 3",
+      "elo": 1932.2158093024038,
+      "wins": 27,
       "losses": 23,
       "character": "FOX",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1908.0819330527274,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": 24.133876249676405,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
