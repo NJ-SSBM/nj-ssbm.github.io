@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798424434816,
+  "lastUpdated": 1798426234445,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -455,6 +455,22 @@
       "tournaments": []
     },
     {
+      "tag": "asgorefan2010",
+      "code": "ABOV#540",
+      "rank": "Gold 2",
+      "elo": 1598.4592679018556,
+      "wins": 63,
+      "losses": 53,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1570.2097075449212,
+      "eloDelta": 28.249560356934353,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "JelqThePeener",
       "code": "HLWY#908",
       "rank": "Gold 2",
@@ -484,22 +500,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "asgorefan2010",
-      "code": "ABOV#540",
-      "rank": "Gold 2",
-      "elo": 1570.2097075449212,
-      "wins": 61,
-      "losses": 53,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1570.2097075449212,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "north",
       "tournaments": []
     },
     {
