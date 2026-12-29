@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798575385532,
+  "lastUpdated": 1798576285758,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -199,22 +199,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Diamond 1",
-      "elo": 2026.2401387792468,
-      "wins": 197,
-      "losses": 177,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2033.8954360358862,
-      "eloDelta": -7.655297256639415,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "Shake Junt",
       "code": "BOO#85",
       "rank": "Diamond 1",
@@ -228,6 +212,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Diamond 1",
+      "elo": 2016.4355847695685,
+      "wins": 197,
+      "losses": 178,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2033.8954360358862,
+      "eloDelta": -17.459851266317628,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
