@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798610485994,
+  "lastUpdated": 1798611386014,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -138,14 +138,14 @@
       "tag": "justice4persona",
       "code": "VIET#145",
       "rank": "Grandmaster",
-      "elo": 2356.5490320546287,
-      "wins": 94,
-      "losses": 63,
+      "elo": 2349.4281754799986,
+      "wins": 95,
+      "losses": 64,
       "character": "CAPTAIN_FALCON",
       "secondary": "PEACH",
       "tertiary": "",
       "yesterdayElo": 2369.275378632988,
-      "eloDelta": -12.726346578359426,
+      "eloDelta": -19.84720315298955,
       "rankChange": "down",
       "location": null,
       "tournaments": []
@@ -602,14 +602,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1327.5042300382092,
+      "elo": 1316.9899434303684,
       "wins": 106,
-      "losses": 107,
+      "losses": 108,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1356.8932411755538,
-      "eloDelta": -29.389011137344596,
+      "eloDelta": -39.903297745185455,
       "rankChange": "down",
       "location": null,
       "tournaments": []
