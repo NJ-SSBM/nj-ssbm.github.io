@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798604185846,
+  "lastUpdated": 1798605085856,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -519,6 +519,22 @@
       "tournaments": []
     },
     {
+      "tag": "PeanutbuttaRyan",
+      "code": "RYDA#315",
+      "rank": "Gold 1",
+      "elo": 1528.3273209595723,
+      "wins": 30,
+      "losses": 22,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1331.2724772313104,
+      "eloDelta": 197.05484372826186,
+      "rankChange": "up",
+      "location": "ocean",
+      "tournaments": []
+    },
+    {
       "tag": "TeamMagmaGrunt",
       "code": "MGMA#124",
       "rank": "Gold 1",
@@ -532,22 +548,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "PeanutbuttaRyan",
-      "code": "RYDA#315",
-      "rank": "Gold 1",
-      "elo": 1504.9687679454412,
-      "wins": 29,
-      "losses": 22,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 173.69629071413078,
-      "rankChange": "up",
-      "location": "ocean",
       "tournaments": []
     },
     {
@@ -583,22 +583,6 @@
       "tournaments": []
     },
     {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 3",
-      "elo": 1356.3035247314015,
-      "wins": 102,
-      "losses": 101,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1356.8932411755538,
-      "eloDelta": -0.5897164441523728,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Undeadmatrix",
       "code": "DEAD#342",
       "rank": "Silver 3",
@@ -611,6 +595,22 @@
       "yesterdayElo": 1349.8509702731258,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 3",
+      "elo": 1348.0879193653905,
+      "wins": 102,
+      "losses": 102,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1356.8932411755538,
+      "eloDelta": -8.805321810163377,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
