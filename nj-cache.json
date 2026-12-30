@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798596985705,
+  "lastUpdated": 1798597885725,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -506,14 +506,14 @@
       "tag": "Midorima",
       "code": "BEEP#267",
       "rank": "Gold 1",
-      "elo": 1527.4816582629496,
-      "wins": 20,
+      "elo": 1541.6706833114035,
+      "wins": 21,
       "losses": 14,
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1563.6903191768633,
-      "eloDelta": -36.20866091391372,
+      "eloDelta": -22.019635865459804,
       "rankChange": "down",
       "location": null,
       "tournaments": []
@@ -554,14 +554,14 @@
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Silver 3",
-      "elo": 1385.156313987512,
-      "wins": 21,
+      "elo": 1410.690912203018,
+      "wins": 22,
       "losses": 21,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 53.88383675620162,
+      "eloDelta": 79.41843497170748,
       "rankChange": "up",
       "location": "ocean",
       "tournaments": []
@@ -583,22 +583,6 @@
       "tournaments": []
     },
     {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 3",
-      "elo": 1360.0349500223872,
-      "wins": 101,
-      "losses": 100,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1356.8932411755538,
-      "eloDelta": 3.141708846833353,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "Undeadmatrix",
       "code": "DEAD#342",
       "rank": "Silver 3",
@@ -611,6 +595,22 @@
       "yesterdayElo": 1349.8509702731258,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 3",
+      "elo": 1343.9242347264544,
+      "wins": 101,
+      "losses": 101,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1356.8932411755538,
+      "eloDelta": -12.969006449099425,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
