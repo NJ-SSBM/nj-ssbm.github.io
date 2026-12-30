@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798601485773,
+  "lastUpdated": 1798602385792,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -554,14 +554,14 @@
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Gold 1",
-      "elo": 1445.6896606530654,
-      "wins": 25,
+      "elo": 1466.0323478363666,
+      "wins": 26,
       "losses": 22,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 114.417183421755,
+      "eloDelta": 134.75987060505622,
       "rankChange": "up",
       "location": "ocean",
       "tournaments": []
