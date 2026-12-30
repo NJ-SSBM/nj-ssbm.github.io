@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798606885905,
+  "lastUpdated": 1798607785940,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -567,22 +567,6 @@
       "tournaments": []
     },
     {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 3",
-      "elo": 1387.5511298624906,
-      "wins": 105,
-      "losses": 102,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1356.8932411755538,
-      "eloDelta": 30.657888686936758,
-      "rankChange": "up",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "ya momma",
       "code": "DICK#254",
       "rank": "Silver 3",
@@ -595,6 +579,22 @@
       "yesterdayElo": 1381.9295028542972,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 3",
+      "elo": 1374.915353247186,
+      "wins": 105,
+      "losses": 103,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1356.8932411755538,
+      "eloDelta": 18.022112071632137,
+      "rankChange": "up",
       "location": null,
       "tournaments": []
     },
