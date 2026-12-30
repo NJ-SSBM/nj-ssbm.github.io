@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798597885725,
+  "lastUpdated": 1798598785728,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -554,14 +554,14 @@
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Silver 3",
-      "elo": 1410.690912203018,
-      "wins": 22,
+      "elo": 1429.6395789863382,
+      "wins": 23,
       "losses": 21,
       "character": "MARTH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 79.41843497170748,
+      "eloDelta": 98.36710175502776,
       "rankChange": "up",
       "location": "ocean",
       "tournaments": []
@@ -583,6 +583,22 @@
       "tournaments": []
     },
     {
+      "tag": "nizwiz",
+      "code": "NIZI#416",
+      "rank": "Silver 3",
+      "elo": 1356.3035247314015,
+      "wins": 102,
+      "losses": 101,
+      "character": "GAME_AND_WATCH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1356.8932411755538,
+      "eloDelta": -0.5897164441523728,
+      "rankChange": "down",
+      "location": null,
+      "tournaments": []
+    },
+    {
       "tag": "Undeadmatrix",
       "code": "DEAD#342",
       "rank": "Silver 3",
@@ -595,22 +611,6 @@
       "yesterdayElo": 1349.8509702731258,
       "eloDelta": 0,
       "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "nizwiz",
-      "code": "NIZI#416",
-      "rank": "Silver 3",
-      "elo": 1343.9242347264544,
-      "wins": 101,
-      "losses": 101,
-      "character": "GAME_AND_WATCH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1356.8932411755538,
-      "eloDelta": -12.969006449099425,
-      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
