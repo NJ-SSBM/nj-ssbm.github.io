@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798588885683,
+  "lastUpdated": 1798589785720,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -55,14 +55,14 @@
       "tag": "stupid song",
       "code": "BATS#195",
       "rank": "Grandmaster",
-      "elo": 2637.0308045855595,
+      "elo": 2634.951772975709,
       "wins": 312,
-      "losses": 77,
+      "losses": 78,
       "character": "PEACH",
       "secondary": "SHEIK",
       "tertiary": "FOX",
       "yesterdayElo": 2661.626286970113,
-      "eloDelta": -24.595482384553634,
+      "eloDelta": -26.67451399440415,
       "rankChange": "down",
       "location": "north",
       "tournaments": []
@@ -202,14 +202,14 @@
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Diamond 1",
-      "elo": 2037.5253788879095,
-      "wins": 199,
+      "elo": 2042.6681281201575,
+      "wins": 200,
       "losses": 180,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2033.8954360358862,
-      "eloDelta": 3.629942852023305,
+      "eloDelta": 8.772692084271284,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
@@ -567,6 +567,22 @@
       "tournaments": []
     },
     {
+      "tag": "PeanutbuttaRyan",
+      "code": "RYDA#315",
+      "rank": "Silver 3",
+      "elo": 1374.1008483894066,
+      "wins": 19,
+      "losses": 19,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1331.2724772313104,
+      "eloDelta": 42.82837115809616,
+      "rankChange": "up",
+      "location": "ocean",
+      "tournaments": []
+    },
+    {
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
@@ -596,22 +612,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "PeanutbuttaRyan",
-      "code": "RYDA#315",
-      "rank": "Silver 3",
-      "elo": 1331.2724772313104,
-      "wins": 17,
-      "losses": 19,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "ocean",
       "tournaments": []
     },
     {
