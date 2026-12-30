@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798666248314,
+  "lastUpdated": 1798667148317,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -39,14 +39,14 @@
       "tag": "stupid song",
       "code": "BATS#195",
       "rank": "Grandmaster",
-      "elo": 2654.853981985424,
-      "wins": 315,
+      "elo": 2664.8560957548207,
+      "wins": 317,
       "losses": 78,
       "character": "PEACH",
       "secondary": "SHEIK",
       "tertiary": "FOX",
       "yesterdayElo": 2641.5187769490085,
-      "eloDelta": 13.335205036415573,
+      "eloDelta": 23.337318805812174,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
