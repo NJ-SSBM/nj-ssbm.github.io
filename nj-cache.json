@@ -1,24 +1,6 @@
 {
-  "lastUpdated": 1798592485663,
+  "lastUpdated": 1798593385656,
   "playerRanks": [
-    {
-      "tag": "404Cray",
-      "code": "CRAY#527",
-      "rank": "Grandmaster",
-      "elo": 2680.0095067631983,
-      "wins": 173,
-      "losses": 42,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2684.3860132598275,
-      "eloDelta": -4.37650649662919,
-      "rankChange": "down",
-      "location": null,
-      "tournaments": [
-        "otw"
-      ]
-    },
     {
       "tag": "Justin",
       "code": "HAWK#2",
@@ -34,6 +16,24 @@
       "rankChange": "none",
       "location": null,
       "tournaments": []
+    },
+    {
+      "tag": "404Cray",
+      "code": "CRAY#527",
+      "rank": "Grandmaster",
+      "elo": 2666.133173432998,
+      "wins": 174,
+      "losses": 43,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2684.3860132598275,
+      "eloDelta": -18.252839826829586,
+      "rankChange": "down",
+      "location": null,
+      "tournaments": [
+        "otw"
+      ]
     },
     {
       "tag": "stupid song",
@@ -567,22 +567,6 @@
       "tournaments": []
     },
     {
-      "tag": "PeanutbuttaRyan",
-      "code": "RYDA#315",
-      "rank": "Silver 3",
-      "elo": 1380.4607361179026,
-      "wins": 20,
-      "losses": 20,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 49.188258886592166,
-      "rankChange": "up",
-      "location": "ocean",
-      "tournaments": []
-    },
-    {
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
@@ -596,6 +580,22 @@
       "eloDelta": 12.375298406234378,
       "rankChange": "up",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "PeanutbuttaRyan",
+      "code": "RYDA#315",
+      "rank": "Silver 3",
+      "elo": 1363.5451577230074,
+      "wins": 20,
+      "losses": 21,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1331.2724772313104,
+      "eloDelta": 32.272680491696974,
+      "rankChange": "up",
+      "location": "ocean",
       "tournaments": []
     },
     {
