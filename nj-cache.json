@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798590685646,
+  "lastUpdated": 1798591585636,
   "playerRanks": [
     {
       "tag": "404Cray",
@@ -202,15 +202,15 @@
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Diamond 1",
-      "elo": 2022.5482364362465,
-      "wins": 200,
-      "losses": 181,
+      "elo": 2038.848088711896,
+      "wins": 201,
+      "losses": 182,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2033.8954360358862,
-      "eloDelta": -11.34719959963968,
-      "rankChange": "down",
+      "eloDelta": 4.952652676009848,
+      "rankChange": "up",
       "location": "north",
       "tournaments": []
     },
@@ -567,6 +567,22 @@
       "tournaments": []
     },
     {
+      "tag": "PeanutbuttaRyan",
+      "code": "RYDA#315",
+      "rank": "Silver 3",
+      "elo": 1380.4607361179026,
+      "wins": 20,
+      "losses": 20,
+      "character": "MARTH",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1331.2724772313104,
+      "eloDelta": 49.188258886592166,
+      "rankChange": "up",
+      "location": "ocean",
+      "tournaments": []
+    },
+    {
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
@@ -580,22 +596,6 @@
       "eloDelta": 12.375298406234378,
       "rankChange": "up",
       "location": null,
-      "tournaments": []
-    },
-    {
-      "tag": "PeanutbuttaRyan",
-      "code": "RYDA#315",
-      "rank": "Silver 3",
-      "elo": 1359.586001612968,
-      "wins": 19,
-      "losses": 20,
-      "character": "MARTH",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1331.2724772313104,
-      "eloDelta": 28.313524381657544,
-      "rankChange": "up",
-      "location": "ocean",
       "tournaments": []
     },
     {
