@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798596085995,
+  "lastUpdated": 1798596985705,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -505,16 +505,16 @@
     {
       "tag": "Midorima",
       "code": "BEEP#267",
-      "rank": "Gold 2",
-      "elo": 1563.6903191768633,
-      "wins": 19,
-      "losses": 12,
+      "rank": "Gold 1",
+      "elo": 1527.4816582629496,
+      "wins": 20,
+      "losses": 14,
       "character": "CAPTAIN_FALCON",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1563.6903191768633,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -36.20866091391372,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
@@ -586,14 +586,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1371.941934447778,
+      "elo": 1360.0349500223872,
       "wins": 101,
-      "losses": 99,
+      "losses": 100,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1356.8932411755538,
-      "eloDelta": 15.048693272224227,
+      "eloDelta": 3.141708846833353,
       "rankChange": "up",
       "location": null,
       "tournaments": []
