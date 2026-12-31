@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798736060730,
+  "lastUpdated": 1798736960701,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -202,15 +202,15 @@
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Diamond 1",
-      "elo": 2061.967099566512,
-      "wins": 214,
-      "losses": 193,
+      "elo": 2049.1678581219408,
+      "wins": 215,
+      "losses": 194,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2050.833230241532,
-      "eloDelta": 11.133869324979969,
-      "rankChange": "up",
+      "eloDelta": -1.6653721195912112,
+      "rankChange": "down",
       "location": "north",
       "tournaments": []
     },
