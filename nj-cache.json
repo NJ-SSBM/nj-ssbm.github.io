@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798676278378,
+  "lastUpdated": 1798681329023,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -218,14 +218,14 @@
       "tag": "JIGGLYMUFF",
       "code": "SSL#398",
       "rank": "Diamond 1",
-      "elo": 2008.7638617813498,
-      "wins": 202,
-      "losses": 184,
+      "elo": 2017.15328154287,
+      "wins": 207,
+      "losses": 188,
       "character": "JIGGLYPUFF",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 2024.9160460273888,
-      "eloDelta": -16.15218424603904,
+      "eloDelta": -7.7627644845188115,
       "rankChange": "down",
       "location": "north",
       "tournaments": []
@@ -503,22 +503,6 @@
       "tournaments": []
     },
     {
-      "tag": "Midorima",
-      "code": "BEEP#267",
-      "rank": "Gold 1",
-      "elo": 1541.6706833114035,
-      "wins": 21,
-      "losses": 14,
-      "character": "CAPTAIN_FALCON",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1541.6706833114035,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "PeanutbuttaRyan",
       "code": "RYDA#315",
       "rank": "Gold 1",
@@ -547,6 +531,22 @@
       "yesterdayElo": 1520.8604772700546,
       "eloDelta": 0,
       "rankChange": "none",
+      "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "Midorima",
+      "code": "BEEP#267",
+      "rank": "Gold 1",
+      "elo": 1482.2299016911027,
+      "wins": 22,
+      "losses": 18,
+      "character": "CAPTAIN_FALCON",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1541.6706833114035,
+      "eloDelta": -59.44078162030087,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
