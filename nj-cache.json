@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798744161836,
+  "lastUpdated": 1798745061834,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -199,22 +199,6 @@
       "tournaments": []
     },
     {
-      "tag": "JIGGLYMUFF",
-      "code": "SSL#398",
-      "rank": "Diamond 1",
-      "elo": 2039.110951606404,
-      "wins": 215,
-      "losses": 195,
-      "character": "JIGGLYPUFF",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 2050.833230241532,
-      "eloDelta": -11.722278635128077,
-      "rankChange": "down",
-      "location": "north",
-      "tournaments": []
-    },
-    {
       "tag": "Shake Junt",
       "code": "BOO#85",
       "rank": "Diamond 1",
@@ -228,6 +212,22 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": null,
+      "tournaments": []
+    },
+    {
+      "tag": "JIGGLYMUFF",
+      "code": "SSL#398",
+      "rank": "Platinum 3",
+      "elo": 2002.1620252278346,
+      "wins": 215,
+      "losses": 197,
+      "character": "JIGGLYPUFF",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 2050.833230241532,
+      "eloDelta": -48.67120501369732,
+      "rankChange": "down",
+      "location": "north",
       "tournaments": []
     },
     {
@@ -362,9 +362,9 @@
       "tag": "BCann",
       "code": "BCAN#305",
       "rank": "Platinum 1",
-      "elo": 1767.1449475785273,
+      "elo": 1755.5630098041825,
       "wins": 202,
-      "losses": 203,
+      "losses": 204,
       "character": "LINK",
       "secondary": "ZELDA",
       "tertiary": "YOUNG_LINK",
