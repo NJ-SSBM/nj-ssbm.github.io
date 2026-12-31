@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798750461947,
+  "lastUpdated": 1798758562080,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -473,15 +473,15 @@
       "tag": "asgorefan2010",
       "code": "ABOV#540",
       "rank": "Gold 2",
-      "elo": 1598.4592679018556,
+      "elo": 1591.0176484425947,
       "wins": 63,
-      "losses": 53,
+      "losses": 54,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1598.4592679018556,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -7.441619459260892,
+      "rankChange": "down",
       "location": "north",
       "tournaments": []
     },
