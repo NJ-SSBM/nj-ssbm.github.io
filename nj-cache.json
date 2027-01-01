@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798790062477,
+  "lastUpdated": 1798790962505,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -584,15 +584,15 @@
     {
       "tag": "new year new me",
       "code": "DICK#254",
-      "rank": "Silver 3",
-      "elo": 1415.1214627521226,
-      "wins": 36,
+      "rank": "Gold 1",
+      "elo": 1435.9144084780141,
+      "wins": 37,
       "losses": 35,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1381.9295028542972,
-      "eloDelta": 33.19195989782543,
+      "eloDelta": 53.98490562371694,
       "rankChange": "up",
       "location": null,
       "tournaments": []
