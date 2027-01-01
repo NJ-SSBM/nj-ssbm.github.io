@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798788262427,
+  "lastUpdated": 1798789162450,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -362,8 +362,8 @@
       "tag": "BCann",
       "code": "BCAN#305",
       "rank": "Gold 3",
-      "elo": 1724.7639708614424,
-      "wins": 210,
+      "elo": 1748.7223734355584,
+      "wins": 212,
       "losses": 215,
       "character": "LINK",
       "secondary": "ZELDA",
@@ -585,14 +585,14 @@
       "tag": "new year new me",
       "code": "DICK#254",
       "rank": "Silver 3",
-      "elo": 1400.2566610804668,
-      "wins": 35,
-      "losses": 34,
+      "elo": 1415.1214627521226,
+      "wins": 36,
+      "losses": 35,
       "character": "SHEIK",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1381.9295028542972,
-      "eloDelta": 18.32715822616956,
+      "eloDelta": 33.19195989782543,
       "rankChange": "up",
       "location": null,
       "tournaments": []
