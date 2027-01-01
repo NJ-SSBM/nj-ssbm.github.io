@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798829663015,
+  "lastUpdated": 1798830563008,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -298,14 +298,14 @@
       "tag": "ernie67",
       "code": "BLUE#851",
       "rank": "Platinum 2",
-      "elo": 1844.367553743051,
-      "wins": 158,
+      "elo": 1867.4366223305155,
+      "wins": 160,
       "losses": 163,
       "character": "FALCO",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1830.0212871299887,
-      "eloDelta": 14.346266613062426,
+      "eloDelta": 37.4153352005269,
       "rankChange": "up",
       "location": "north",
       "tournaments": []
