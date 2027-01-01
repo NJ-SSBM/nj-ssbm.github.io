@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798822462945,
+  "lastUpdated": 1798829663015,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -295,6 +295,22 @@
       "tournaments": []
     },
     {
+      "tag": "ernie67",
+      "code": "BLUE#851",
+      "rank": "Platinum 2",
+      "elo": 1844.367553743051,
+      "wins": 158,
+      "losses": 163,
+      "character": "FALCO",
+      "secondary": "",
+      "tertiary": "",
+      "yesterdayElo": 1830.0212871299887,
+      "eloDelta": 14.346266613062426,
+      "rankChange": "up",
+      "location": "north",
+      "tournaments": []
+    },
+    {
       "tag": "Rein9",
       "code": "ZADA#734",
       "rank": "Platinum 2",
@@ -308,22 +324,6 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "ocean",
-      "tournaments": []
-    },
-    {
-      "tag": "ernie67",
-      "code": "BLUE#851",
-      "rank": "Platinum 1",
-      "elo": 1830.0212871299887,
-      "wins": 157,
-      "losses": 163,
-      "character": "FALCO",
-      "secondary": "",
-      "tertiary": "",
-      "yesterdayElo": 1830.0212871299887,
-      "eloDelta": 0,
-      "rankChange": "none",
-      "location": "north",
       "tournaments": []
     },
     {
