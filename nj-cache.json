@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798837763041,
+  "lastUpdated": 1798838663048,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -618,14 +618,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1319.0693964697766,
-      "wins": 108,
+      "elo": 1341.2399260424766,
+      "wins": 110,
       "losses": 110,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1316.9899434303684,
-      "eloDelta": 2.079453039408236,
+      "eloDelta": 24.24998261210817,
       "rankChange": "up",
       "location": null,
       "tournaments": []
