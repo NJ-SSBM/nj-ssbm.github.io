@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798765762186,
+  "lastUpdated": 1798766662208,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -359,21 +359,6 @@
       "tournaments": []
     },
     {
-      "tag": "BCann",
-      "code": "BCAN#305",
-      "rank": "Gold 3",
-      "elo": 1712.8898340751225,
-      "wins": 202,
-      "losses": 209,
-      "character": "LINK",
-      "secondary": "ZELDA",
-      "tertiary": "YOUNG_LINK",
-      "eloDelta": 0,
-      "rankChange": "new",
-      "location": null,
-      "tournaments": []
-    },
-    {
       "tag": "The Milkman",
       "code": "MILK#228",
       "rank": "Gold 3",
@@ -387,6 +372,21 @@
       "eloDelta": 0,
       "rankChange": "none",
       "location": "north",
+      "tournaments": []
+    },
+    {
+      "tag": "BCann",
+      "code": "BCAN#305",
+      "rank": "Gold 3",
+      "elo": 1700.8596179882888,
+      "wins": 202,
+      "losses": 210,
+      "character": "LINK",
+      "secondary": "ZELDA",
+      "tertiary": "YOUNG_LINK",
+      "eloDelta": 0,
+      "rankChange": "new",
+      "location": null,
       "tournaments": []
     },
     {
