@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798839563045,
+  "lastUpdated": 1798840463068,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -151,7 +151,7 @@
       "tournaments": []
     },
     {
-      "tag": "thegoyantwan",
+      "tag": "this is not ant",
       "code": "DESO#590",
       "rank": "Master 2",
       "elo": 2280.7120918728983,
@@ -439,7 +439,7 @@
       "tournaments": []
     },
     {
-      "tag": "M3",
+      "tag": "M3TAMORPHOSIS",
       "code": "ENVY#3",
       "rank": "Gold 2",
       "elo": 1628.0839795692505,
@@ -618,14 +618,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1332.0234509457348,
-      "wins": 110,
+      "elo": 1342.6832482584314,
+      "wins": 111,
       "losses": 111,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1316.9899434303684,
-      "eloDelta": 15.03350751536641,
+      "eloDelta": 25.693304828062992,
       "rankChange": "up",
       "location": null,
       "tournaments": []
