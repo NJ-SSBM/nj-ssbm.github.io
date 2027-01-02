@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798881863632,
+  "lastUpdated": 1798891763730,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -362,15 +362,15 @@
       "tag": "BCann",
       "code": "BCAN#305",
       "rank": "Gold 3",
-      "elo": 1746.43812486356,
+      "elo": 1745.7619425744197,
       "wins": 222,
-      "losses": 225,
+      "losses": 226,
       "character": "LINK",
       "secondary": "ZELDA",
       "tertiary": "YOUNG_LINK",
       "yesterdayElo": 1746.43812486356,
-      "eloDelta": 0,
-      "rankChange": "none",
+      "eloDelta": -0.6761822891403426,
+      "rankChange": "down",
       "location": null,
       "tournaments": []
     },
