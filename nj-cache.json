@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798862963446,
+  "lastUpdated": 1798863863452,
   "playerRanks": [
     {
       "tag": "Justin",
@@ -362,14 +362,14 @@
       "tag": "BCann",
       "code": "BCAN#305",
       "rank": "Gold 3",
-      "elo": 1744.924770613496,
+      "elo": 1731.1095321565901,
       "wins": 216,
-      "losses": 221,
+      "losses": 222,
       "character": "LINK",
       "secondary": "ZELDA",
       "tertiary": "YOUNG_LINK",
       "yesterdayElo": 1750.222207527553,
-      "eloDelta": -5.297436914057016,
+      "eloDelta": -19.11267537096296,
       "rankChange": "down",
       "location": null,
       "tournaments": []
@@ -602,14 +602,14 @@
       "tag": "nizwiz",
       "code": "NIZI#416",
       "rank": "Silver 3",
-      "elo": 1358.6239429458346,
-      "wins": 115,
+      "elo": 1369.999714538054,
+      "wins": 116,
       "losses": 114,
       "character": "GAME_AND_WATCH",
       "secondary": "",
       "tertiary": "",
       "yesterdayElo": 1316.9899434303684,
-      "eloDelta": 41.63399951546626,
+      "eloDelta": 53.00977110768554,
       "rankChange": "up",
       "location": null,
       "tournaments": []
